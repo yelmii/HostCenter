@@ -4,3 +4,15 @@
 @import "base/base";
 @import "base/typo";
 
+body{
+    background: $color-gray-0;
+}
+.wrap{
+    @include centerXY;
+    position: absolute;
+    min-width: 400px;
+    width: 80%;
+    height: 600px;
+    box-shadow: 4px 10px 20px 5px rgba(0,0,0,.07);
+    background-color: #fff;
+}

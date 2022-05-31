@@ -326,3 +326,19 @@ input[type="number"].width-100 {
   display: block;
   margin: 0 auto;
 }
+
+body {
+  background: #f0f0f0;
+}
+
+.wrap {
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  position: absolute;
+  min-width: 400px;
+  width: 80%;
+  height: 600px;
+  box-shadow: 4px 10px 20px 5px rgba(0, 0, 0, 0.07);
+  background-color: #fff;
+}
