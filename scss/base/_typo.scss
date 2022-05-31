@@ -1,0 +1,47 @@
+// color
+.color-red {
+  color: $color-red;
+}
+.color-blue {
+  color: $color-blue;
+}
+.color-blue-green {
+  color: $color-blue-green;
+}
+.color-green {
+  color: $color-green;
+}
+.color-gray {
+  color: $color-gray-2;
+}
+.color-white{
+  color: #fff;
+}
+
+//align
+.text-left {
+  text-align: left;
+}
+.text-right {
+  text-align: right;
+}
+.text-center {
+  text-align: center;
+}
+
+
+//hide-font
+.hide-font {
+  text-indent: -999999px;
+  font-size: 0px;
+}
+
+//폰트말줄임표
+.ellipsis {
+  overflow: hidden;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: block;
+  margin: 0 auto;
+}

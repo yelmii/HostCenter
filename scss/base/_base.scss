@@ -1,0 +1,194 @@
+//폰트페이스
+@font-face {
+  font-family: SpoqaHanSansNeo;
+  src: url(../../font/SpoqaHanSansNeo-Bold.woff2) format("woff2"),
+    url(../../font/SpoqaHanSansNeo-Bold.otf) format("opentype");
+  font-weight: 500;
+}
+@font-face {
+  font-family: SpoqaHanSansNeo;
+  src: url(../../font/SpoqaHanSansNeo-Medium.woff2) format("woff2"),
+    url(../../font/SpoqaHanSansNeo-Medium.otf) format("opentype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: SpoqaHanSansNeo;
+  src: url(../../font/SpoqaHanSansNeo-Regular.woff2) format("woff2"),
+    url(../../font/SpoqaHanSansNeo-Regular.otf) format("opentype");
+  font-weight: 300;
+}
+@font-face {
+  font-family: SpoqaHanSansNeo;
+  src: url(../../font/SpoqaHanSansNeo-Light.woff2) format("woff2"),
+    url(../../font/SpoqaHanSansNeo-Light.otf) format("opentype");
+  font-weight: 200;
+}
+@font-face {
+  font-family: SpoqaHanSansNeo;
+  src: url(../../font/SpoqaHanSansNeo-Thin.woff2) format("woff2"),
+    url(../../font/SpoqaHanSansNeo-Thin.otf) format("opentype");
+  font-weight: 100;
+}
+
+//리셋
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  min-width: 1200px;
+  color: #333;
+  @include font();
+  line-height: 130%;
+}
+img {
+  border: 0;
+  width: 100%;
+}
+a {
+  text-decoration: none;
+}
+ul,
+li,
+ol {
+  list-style: none;
+}
+
+address {
+  font-style: normal;
+}
+a {
+  color: #1a1a1a;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 16px;
+  font-weight: normal;
+}
+p {
+  font-size: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+//폼요소에 폰트적용
+input::placeholder {
+  @include font();
+}
+input:-ms-input-placeholder {
+  @include font();
+}
+input::-webkit-input-placeholder {
+  @include font();
+}
+input {
+  @include font();
+}
+textarea {
+  @include font();
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid $color-gray-2;
+  resize: none;
+}
+textarea::placeholder {
+  @include font();
+}
+
+//컨테이너
+.container {
+  width: 75%;
+  min-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+//로딩이미지
+.viewLoading {
+  height: 100%;
+  left: 0px;
+  position: fixed;
+  top: 0px;
+  width: 100%;
+  filter: alpha(opacity=50);
+  opacity: 0.5;
+  background-color: white;
+  z-index: 199;
+  -moz-opacity: 0.5;
+}
+
+.loading-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 35px;
+  height: 35px;
+  z-index: 200;
+}
+
+
+
+
+
+//너비높이
+.width-auto {
+  width: auto;
+}
+.memo {
+  min-height: 200px;
+}
+.min-height100 {
+  min-height: 100px;
+}
+@for $i from 1 through 10 {
+  .width-#{$i}0 {
+    width: ($i * 10%);
+  }
+  input[type="number"].width-#{$i}0 {
+    width: ($i * 10%);
+  }
+}
+
+//여백
+.mr-8 {
+  margin-right: 8px;
+}
+.mb-10 {
+  margin-bottom: 10px;
+}
+.mb-30 {
+  margin-bottom: 30px;
+}
+.mt-10 {
+  margin-top: 10px;
+}
+
+//요소정렬
+.space-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+.align-items {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  line-height: 0;
+}
+.flex {
+  display: flex;
+}
+//백그라운드 색깔
+.backgroundBlue {
+  background: $color-blue-0;
+}
