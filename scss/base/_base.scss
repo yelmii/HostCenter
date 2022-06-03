@@ -1,32 +1,32 @@
 //폰트페이스
 @font-face {
-  font-family: SpoqaHanSansNeo;
-  src: url(../../font/SpoqaHanSansNeo-Bold.woff2) format("woff2"),
-    url(../../font/SpoqaHanSansNeo-Bold.otf) format("opentype");
+  font-family: SpoqaSanSansNeo;
+  src: url(../font/SpoqaHanSansNeo-Bold.woff2) format("woff2"),
+    url(../font/SpoqaHanSansNeo-Bold.otf) format("opentype");
   font-weight: 500;
 }
 @font-face {
-  font-family: SpoqaHanSansNeo;
-  src: url(../../font/SpoqaHanSansNeo-Medium.woff2) format("woff2"),
-    url(../../font/SpoqaHanSansNeo-Medium.otf) format("opentype");
+  font-family: SpoqaSanSansNeo;
+  src: url(../font/SpoqaHanSansNeo-Medium.woff2) format("woff2"),
+    url(../font/SpoqaHanSansNeo-Medium.otf) format("opentype");
   font-weight: 400;
 }
 @font-face {
-  font-family: SpoqaHanSansNeo;
-  src: url(../../font/SpoqaHanSansNeo-Regular.woff2) format("woff2"),
-    url(../../font/SpoqaHanSansNeo-Regular.otf) format("opentype");
+  font-family: SpoqaSanSansNeo;
+  src: url(../font/SpoqaHanSansNeo-Regular.woff2) format("woff2"),
+    url(../font/SpoqaHanSansNeo-Regular.otf) format("opentype");
   font-weight: 300;
 }
 @font-face {
-  font-family: SpoqaHanSansNeo;
-  src: url(../../font/SpoqaHanSansNeo-Light.woff2) format("woff2"),
-    url(../../font/SpoqaHanSansNeo-Light.otf) format("opentype");
+  font-family: SpoqaSanSansNeo;
+  src: url(../font/SpoqaHanSansNeo-Light.woff2) format("woff2"),
+    url(../font/SpoqaHanSansNeo-Light.otf) format("opentype");
   font-weight: 200;
 }
 @font-face {
-  font-family: SpoqaHanSansNeo;
-  src: url(../../font/SpoqaHanSansNeo-Thin.woff2) format("woff2"),
-    url(../../font/SpoqaHanSansNeo-Thin.otf) format("opentype");
+  font-family: SpoqaSanSansNeo;
+  src: url(../font/SpoqaHanSansNeo-Thin.woff2) format("woff2"),
+    url(../font/SpoqaHanSansNeo-Thin.otf) format("opentype");
   font-weight: 100;
 }
 
@@ -42,6 +42,7 @@ body {
   color: #333;
   @include font();
   line-height: 130%;
+  letter-spacing: -1px;
 }
 img {
   border: 0;
@@ -77,7 +78,7 @@ p {
 }
 
 .hidden {
-  display: none;
+  visibility: hidden;
 }
 
 //폼요소에 폰트적용
@@ -146,9 +147,6 @@ textarea::placeholder {
 .memo {
   min-height: 200px;
 }
-.min-height100 {
-  min-height: 100px;
-}
 @for $i from 1 through 10 {
   .width-#{$i}0 {
     width: ($i * 10%);
@@ -156,6 +154,14 @@ textarea::placeholder {
   input[type="number"].width-#{$i}0 {
     width: ($i * 10%);
   }
+}
+.max-height-300{
+  max-height: 300px;
+  overflow-y: auto;
+  @include grayScrollbar;
+}
+.min-height-300px{
+  min-height: 300px;
 }
 
 //여백
@@ -177,16 +183,15 @@ textarea::placeholder {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px 0;
 }
 .align-items {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  line-height: 0;
 }
 .flex {
   display: flex;
+  justify-content: center;
 }
 //백그라운드 색깔
 .backgroundBlue {

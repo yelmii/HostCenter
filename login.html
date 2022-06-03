@@ -10,22 +10,22 @@
 </head>
 <body>
     <div class="wrap">
-        <h1><img src="images/logo.svg" alt="호스트센터 로고">통합 로그인</h1>
-        <div class="flex">
+        <h1 class="login-tit"><span class="logo">HOSTCENTER</span> 통합 로그인</h1>
+        <div class="flex mb-30">
             <a href="#none" class="account-btn active">대표계정</a>
             <a href="#none" class="account-btn">관리자</a>
         </div>
-        <div class="width80">
-            <input type="text" class="mb-10" placeholder="대표계정">
-            <input type="password" class="mb-10" placeholder="비밀번호">
+        <div class="login-input-wrap width-90">
+            <input type="text" class="width-100 mb-10" placeholder="대표계정">
+            <input type="password" class="width-100 mb-10" placeholder="비밀번호">
             <label><input type="checkbox" class="mr-8"> 아이디 저장</label>
         </div>
-        <div class="width50">
+        <div class="login-btn-wrap width-60">
             <a href="#none" class="login-btn">로그인</a>
-            <a href="#none" class="google-login-btn">구글 아이디로 로그인</a>
-            <a href="#none" class="naver-login-btn">네이버 아이디로 로그인</a>
+            <a href="#none" class="login-btn login-google">구글  아이디로 로그인</a>
+            <a href="#none" class="login-btn login-naver">네이버 아이디로 로그인</a>
         </div>
-        <div class="width40 flex">
+        <div class="search-id width40 flex">
             <a href="#none" class="hover-purple">아이디/비밀번호 찾기</a>
             <a href="#none" class="hover-purple">회원가입</a>
         </div>
@@ -34,9 +34,11 @@
         <div class="current-lang">
             <a href="#none">KO</a>
         </div>
-        <a href="#none" class="other-lang">ko</a>
-        <a href="#none" class="other-lang">en</a>
-        <a href="#none" class="other-lang">cn</a>
+        <div class="other-lang hidden">
+            <a href="#none">ko</a>
+            <a href="#none">en</a>
+            <a href="#none">cn</a>
+        </div>
     </div>
 </body>
 </html>

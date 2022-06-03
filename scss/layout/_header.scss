@@ -1,0 +1,115 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid $color-gray-3;
+  .btn-nav-toggle {
+    border-right: 1px solid $color-gray-3;
+    width: 60px;
+      height: 60px;
+    a {
+      width: 100%;
+      height: 100%;
+      display: block;
+      background: $color-gray-1;
+      background: url(../images/icon_arrow.png) no-repeat center;
+      background-size: 26px;
+      transform: rotate(180deg);
+    }
+  }
+  
+  .menu-icon {
+    width: 60px;
+    height: 60px;
+    position: relative;
+    border-left: 1px solid $color-gray-3;
+    a.user-info {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: url(../images/icon_user.png) no-repeat center;
+      background-size: 26px;
+    }
+    a.alarm {
+        display: block;
+      width: 100%;
+      height: 100%;
+      background: url(../images/icon_alarm.png) no-repeat center;
+      background-size: 26px;
+    }
+    a.quick-menu {
+        display: block;
+      width: 100%;
+      height: 100%;
+      background: url(../images/icon_quick_menu.png) no-repeat center;
+      background-size: 26px;
+    }
+
+    .toggle-box{
+      position: absolute;
+      background: #fff;
+      right: 0;
+      border: 1px solid $color-gray-2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      width: 250px;
+    
+      &.user-info{
+        padding: 26px 0;
+
+        .user-name{
+          font-size: 18px;
+          font-weight: 500;
+          margin-bottom: 20px;
+        }
+      }
+
+      &.alarm{
+        ul{
+          width: 100%;
+          li a{
+            display: block;
+            width: 100%;
+            padding: 10px;
+            &:hover{
+              background: $color-gray-1;
+            }
+          }
+        } 
+        
+        .btn-inquiry-details{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          width: 100%;
+          background: $color-primary;
+          color: #fff;
+          padding: 8px;
+          font-size: 14px;
+          &:hover{
+            background: $color-primary-dark;
+          }
+        }
+
+      }
+
+      &.quick-menu{
+        width: 150px;
+        li{
+          width: 100%;
+          a{
+            display: block;
+            width: 100%;
+            padding: 10px;
+            &:hover{
+              background: $color-gray-1;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
