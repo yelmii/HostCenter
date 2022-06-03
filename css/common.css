@@ -751,7 +751,7 @@ table td {
 
 .main .board {
   padding: 20px 0;
-  background: #Fff;
+  background: #fff;
   border-radius: 6px;
   margin: 10px;
 }
@@ -808,7 +808,7 @@ table td {
   border-radius: 4px;
   border: 1px solid #aaa4f3;
   font-size: 14px;
-  transition: .2s;
+  transition: 0.2s;
 }
 
 .main .monitoring .btn-left .btn-tab.active {
@@ -823,7 +823,7 @@ table td {
   color: #fff;
 }
 
-.traffic-status-section .ip-search-wrap {
+.main .traffic-status-section .ip-search-wrap {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -832,7 +832,7 @@ table td {
   margin: auto;
 }
 
-.traffic-status-section .ip-search-wrap .ip-search {
+.main .traffic-status-section .ip-search-wrap .ip-search {
   width: 90%;
   height: 40px;
   border: 1px solid #cfcfcf;
@@ -842,16 +842,17 @@ table td {
   padding: 0 10px;
 }
 
-.traffic-status-section .ip-search-wrap .ip-search .ip {
+.main .traffic-status-section .ip-search-wrap .ip-search .ip {
   display: flex;
   background: #ebebeb;
 }
 
-.traffic-status-section .ip-search-wrap .ip-search .ip span {
+.main .traffic-status-section .ip-search-wrap .ip-search .ip span {
   padding: 2px 4px;
 }
 
-.traffic-status-section .ip-search-wrap .ip-search input, .traffic-status-section .ip-search-wrap .ip-search input:focus {
+.main .traffic-status-section .ip-search-wrap .ip-search input,
+.main .traffic-status-section .ip-search-wrap .ip-search input:focus {
   border: none;
 }
 
