@@ -119,6 +119,18 @@ textarea::placeholder {
   font-weight: 300;
 }
 
+select {
+  font-family: 'SpoqaSanSansNeo', sans-serif;
+  font-weight: 300;
+}
+
+input, select {
+  padding: 6px;
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
 .container {
   width: 75%;
   min-width: 1200px;
@@ -262,6 +274,14 @@ input[type="number"].width-100 {
   margin-right: 8px;
 }
 
+.mr-20 {
+  margin-right: 20px;
+}
+
+.mb-4 {
+  margin-bottom: 4px;
+}
+
 .mb-10 {
   margin-bottom: 10px;
 }
@@ -291,8 +311,28 @@ input[type="number"].width-100 {
   justify-content: center;
 }
 
-.backgroundBlue {
-  background: #c2daf5;
+.bg-red {
+  background: #dc3545;
+}
+
+.bg-yello {
+  background: #ffc107;
+}
+
+.bg-green {
+  background: #28a745;
+}
+
+.bg-gray-0 {
+  background: #f5f5f5;
+}
+
+.bg-gray-1 {
+  background: #ebebeb;
+}
+
+.bg-gray-2 {
+  background: #cfcfcf;
 }
 
 .color-red {
@@ -359,6 +399,10 @@ h2 {
 
 h3.board-tit {
   font-size: 18px;
+  font-weight: 500;
+}
+
+.weight-500 {
   font-weight: 500;
 }
 

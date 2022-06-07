@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>마이페이지 | 호스트센터</title>
+    <link rel="stylesheet" href="../css/common.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <nav class="nav">
+
+            <ul class="dep1">
+                <li>
+                    <h1 class="logo">HOST<br>CENTER</h1>
+                </li>
+                <li>
+                    <a href="#none"> Dashboard</a>
+                    <ul class="dep2">
+                        <li><a href="#none">요금 대시보드</a></li>
+                        <li><a href="#none">콘솔 대시보드</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#none" class="active">Console</a>
+                    <ul class="dep2">
+                        <li>
+                            <a href="#none">모니터링</a>
+                            <ul class="dep3">
+                                <li><a href="#none">실시간 모니터링</a></li>
+                                <li><a href="#none">모니터링 설정변경</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#none">트래픽</a></li>
+                        <li><a href="#none">네임서버 관리</a></li>
+                        <li><a href="#none">리포팅</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#none">Mypage</a>
+                    <ul class="dep2">
+                        <li>
+                            <a href="#none">요금관리</a>
+                            <ul class="dep3">
+                                <li><a href="#none">청구서 관리</a></li>
+                                <li><a href="#none">납부내역 관리</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#none">서비스관리</a></li>
+                        <li>
+                            <a href="#none">그룹관리</a>
+                            <ul class="dep3">
+                                <li><a href="#none">청구 그룹</a></li>
+                                <li><a href="#none">콘솔 그룹</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#none">지원센터</a>
+                    <ul class="dep2">
+                        <li><a href="#none">문의하기</a></li>
+                        <li><a href="#none">방문예약</a></li>
+                        <li><a href="#none">작업의뢰서</a></li>
+                        <li><a href="#none">문의내역</a></li>
+                        <li><a href="#none">공지사항</a></li>
+                        <li><a href="#none">보안뉴스</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <div class="main-cont">
+            <header class="header">
+                <div class="flex">
+                    <div class="btn-nav-toggle"><a href="#none" class="hide-font">메뉴열기</a></div>
+                    <h2>문의하기</h2>
+                </div>
+                <div class="flex">
+                    <div class="menu-icon">
+                        <a href="#none" class="user-info hide-font">내정보</a>
+
+                        <div class="toggle-box user-info hidden">
+                            <div class="user-name">(주)에이플러스교육원님</div>
+                            <div class="btn-center">
+                                <button type="button" class="btn-red">로그아웃</button>
+                                <button type="button">계정관리</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-icon">
+                        <a href="#none" class="alarm hide-font">알람내역</a>
+
+                        <div class="toggle-box alarm hidden">
+                            <ul>
+                                <li><a href="#none">알람1</a></li>
+                            </ul>
+                            <a href="#none" class="btn-inquiry-details">나의 문의내역</a>
+                        </div>
+                    </div>
+                    <div class="menu-icon">
+                        <a href="#none" class="quick-menu hide-font">바로가기 메뉴</a>
+
+                        <ul class="toggle-box quick-menu hidden">
+                            <li><a href="#none">호스트센터</a></li>
+                            <li><a href="#none">누리클라우드</a></li>
+                            <li><a href="#none">클라우드 콘솔</a></li>
+                            <li><a href="#none">회사소개</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </header>
+            <main class="main">
+                <section class="board-create-wrap">
+                    <div class="question-category-wrap">
+                        <a href="#none" class="question-category active">기술문의</a>
+                        <a href="#none" class="question-category">요금문의</a>
+                        <a href="#none" class="question-category">영업문의</a>
+                    </div>
+                    <div class="board">
+                        <div class="flex">
+                            <label>
+                                <span class="mr-8">관리자</span>
+                                <select>
+                                    <option>관리자</option>
+                                </select>
+                            </label>
+                            <label><span class="mr-8">연락처</span><input type="text"></label>
+                            <label><span class="mr-8">이메일</span><input type="text"></label>
+                            <a href="#none" class="btn-round-primary">관리자 추가</a>
+                        </div>
+                        <div class="flex">
+                            <label>
+                                <span class="mr-8">서비스 유형</span>
+                                <select>
+                                    <option>서비스 유형을 선택하세요.</option>
+                                </select>
+                            </label>
+                            <label>
+                                <span class="mr-8">서버 IP</span>
+                                <select>
+                                    <option>서버 IP를 선택하세요.</option>
+                                </select>
+                            </label>
+                        </div>
+                        <div class="flex">
+                            <select class="mr-8">
+                                <option>문의유형</option>
+                            </select>
+                            <input type="text" placeholder="제목을 입력하세요." class="width-50">
+                        </div>
+                        <div class="text-editor"></div>
+                        <div class="flex">
+                            <input type="file" id="File" hidden>
+                            <span class="file-name width-20">파일을 선택하세요</span> <label for="File" class="btn-upfile">파일등록</label>
+                        </div>
+                        <div class="info-wrap mb-10">
+                            <p>※ 첨부파일은 최대 5개까지 첨부 가능합니다.</p>
+                            <p>※ 첨부파일의 본문삽입은 이미지파일(.jpg, .png, .gif)만 가능합니다.</p>
+                        </div>
+                        <button type="button" class="btn-primary-bg">문의하기</button>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

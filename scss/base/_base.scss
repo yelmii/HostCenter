@@ -104,6 +104,17 @@ textarea {
 textarea::placeholder {
   @include font();
 }
+select{
+  @include font();
+}
+
+//폼요소
+input, select{
+  padding: 6px;
+  border: 1px solid $color-gray-2;
+  border-radius: 4px;
+  cursor: pointer;
+}
 
 //컨테이너
 .container {
@@ -168,6 +179,12 @@ textarea::placeholder {
 .mr-8 {
   margin-right: 8px;
 }
+.mr-20{
+  margin-right: 20px;
+}
+.mb-4 {
+  margin-bottom: 4px;
+}
 .mb-10 {
   margin-bottom: 10px;
 }
@@ -193,7 +210,23 @@ textarea::placeholder {
   display: flex;
   justify-content: center;
 }
-//백그라운드 색깔
-.backgroundBlue {
-  background: $color-blue-0;
+
+//백그라운드색
+.bg-red{
+  background: $color-red;
+}
+.bg-yello{
+  background: $color-yellow;
+}
+.bg-green{
+  background: $color-green;
+}
+.bg-gray-0{
+  background: $color-gray-0;
+}
+.bg-gray-1{
+  background: $color-gray-1;
+}
+.bg-gray-2{
+  background: $color-gray-2;
 }

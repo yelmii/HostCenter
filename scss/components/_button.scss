@@ -44,9 +44,10 @@ button {
   }
 }
 
-a.btn-basic{
-  display: block;
-  border: 1px solid $color-gray-4;
+.btn-basic{
+  display: flex;
+  align-items: center;
+  border: 1px solid $color-gray-3;
   background: #fff;
   padding: 4px 8px;
   border-radius: 4px;
@@ -58,7 +59,33 @@ a.btn-basic{
     background: $color-gray-4;
     color: #fff;
   }
+  
 }
+
+.btn-upfile{
+  @extend .btn-basic;
+  background: $color-gray-0;
+  font-weight: 500;
+  transition: 0s;
+
+  &:hover{
+    border: 1px solid $color-primary;
+    background: $color-gray-0;
+    color: $color-primary;
+  }
+}
+.btn-round-primary{
+  @extend .btn-basic;
+  color: $color-primary;
+  border-radius: 50px;
+  border: 1px solid $color-primary;
+  &:hover {
+    background: $color-sub;
+    color: $color-primary;
+  }
+}
+
+
 
 //button shadow
 .btn-shadow {
@@ -69,6 +96,19 @@ a.btn-basic{
   }
 
 //버튼색깔
+.btn-primary-bg{
+  background: $color-primary;
+  border: 1px solid $color-primary;
+  color: #fff;
+  padding: 10px 30px;
+  font-size: 16px;
+  &:hover{
+    background: $color-primary;
+    border: 1px solid $color-primary;
+    opacity: .7;
+  }
+}
+
 .btn-red {
   border: 1px solid $color-red;
   color: $color-red;

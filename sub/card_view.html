@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>호스트센터 호스팅콘솔</title>
+    <link rel="stylesheet" href="../css/common.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <nav class="nav">
+
+            <ul class="dep1">
+                <li>
+                    <h1 class="logo">HOST<br>CENTER</h1>
+                </li>
+                <li>
+                    <a href="#none"> Dashboard</a>
+                    <ul class="dep2">
+                        <li><a href="#none">요금 대시보드</a></li>
+                        <li><a href="#none">콘솔 대시보드</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#none" class="active">Console</a>
+                    <ul class="dep2">
+                        <li>
+                            <a href="#none">모니터링</a>
+                            <ul class="dep3">
+                                <li><a href="#none">실시간 모니터링</a></li>
+                                <li><a href="#none">모니터링 설정변경</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#none">트래픽</a></li>
+                        <li><a href="#none">네임서버 관리</a></li>
+                        <li><a href="#none">리포팅</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#none">Mypage</a>
+                    <ul class="dep2">
+                        <li>
+                            <a href="#none">요금관리</a>
+                            <ul class="dep3">
+                                <li><a href="#none">청구서 관리</a></li>
+                                <li><a href="#none">납부내역 관리</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#none">서비스관리</a></li>
+                        <li>
+                            <a href="#none">그룹관리</a>
+                            <ul class="dep3">
+                                <li><a href="#none">청구 그룹</a></li>
+                                <li><a href="#none">콘솔 그룹</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#none">지원센터</a>
+                    <ul class="dep2">
+                        <li><a href="#none">문의하기</a></li>
+                        <li><a href="#none">방문예약</a></li>
+                        <li><a href="#none">작업의뢰서</a></li>
+                        <li><a href="#none">문의내역</a></li>
+                        <li><a href="#none">공지사항</a></li>
+                        <li><a href="#none">보안뉴스</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <div class="main-cont">
+            <header class="header">
+                <div class="flex">
+                    <div class="btn-nav-toggle"><a href="#none" class="hide-font">메뉴열기</a></div>
+                    <h2>대시보드</h2>
+                </div>
+                <div class="flex">
+                    <div class="menu-icon">
+                        <a href="#none" class="user-info hide-font">내정보</a>
+
+                        <div class="toggle-box user-info hidden">
+                            <div class="user-name">(주)에이플러스교육원님</div>
+                            <div class="btn-center">
+                                <button type="button" class="btn-red">로그아웃</button>
+                                <button type="button">계정관리</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-icon">
+                        <a href="#none" class="alarm hide-font">알람내역</a>
+
+                        <div class="toggle-box alarm hidden">
+                            <ul>
+                                <li><a href="#none">알람1</a></li>
+                            </ul>
+                            <a href="#none" class="btn-inquiry-details">나의 문의내역</a>
+                        </div>
+                    </div>
+                    <div class="menu-icon">
+                        <a href="#none" class="quick-menu hide-font">바로가기 메뉴</a>
+
+                        <ul class="toggle-box quick-menu hidden">
+                            <li><a href="#none">호스트센터</a></li>
+                            <li><a href="#none">누리클라우드</a></li>
+                            <li><a href="#none">클라우드 콘솔</a></li>
+                            <li><a href="#none">회사소개</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </header>
+            <main class="main">
+                <section class="card-view-wrap">
+                    <div class="board">
+                        <div class="flex">
+                            <div class="ui-wrap">
+                                <a href="#none" class="active">리스트뷰</a>
+                                <a href="#none" class="mr-20">카드뷰</a>
+                                <a href="#none" class="btn-state btn-state-1">정상 <span class="weight-500">19개</span></a>
+                                <a href="#none" class="btn-state btn-state-2">비정상<span class="weight-500">19개</span></a>
+                                <a href="#none" class="btn-state btn-state-3">전체<span class="weight-500">19개</span></a>
+                                <a href="#none" class="btn-state btn-state-4">미등록<span class="weight-500">19개</span></a>
+                            </div>
+                            <div class="search">
+                                <input type="search" placeholder="검색 : ip, tag">
+                                <button type="button">검색</button>
+                            </div>
+                        </div>
+                        <ul class="card-wrap">
+                            <li class="card">
+                                <div class="card-top">
+                                    <div class="ip">
+                                        <span class="state-circle bg-red"></span>
+                                        221.143.23.34
+                                    </div>
+                                    <div class="services-list">
+                                        <span>Ping</span>
+                                        <span>3389</span>
+                                        <span>80</span>
+                                        <span>storage</span>
+                                    </div>
+                                </div>
+                                <div class="card-middle">
+                                    <div class="traffic-wrap">
+                                        <span class="traffic-title-in">IN</span>
+                                        <span>177.79 Mbps</span>
+                                    </div>
+                                    <div class="traffic-wrap">
+                                        <span class="traffic-title-out">OUT</span>
+                                        <span>177.79 Mbps</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">CPU</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">Memory</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">Disk</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <div class="card-top">
+                                    <div class="ip">
+                                        <span class="state-circle bg-red"></span>
+                                        221.143.23.34
+                                    </div>
+                                    <div class="services-list">
+                                        <span>Ping</span>
+                                        <span>3389</span>
+                                        <span>80</span>
+                                        <span>storage</span>
+                                    </div>
+                                </div>
+                                <div class="card-middle">
+                                    <div class="traffic-wrap">
+                                        <span class="traffic-title-in">IN</span>
+                                        <span>177.79 Mbps</span>
+                                    </div>
+                                    <div class="traffic-wrap">
+                                        <span class="traffic-title-out">OUT</span>
+                                        <span>177.79 Mbps</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">CPU</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">Memory</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">Disk</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <div class="card-top">
+                                    <div class="ip">
+                                        <span class="state-circle bg-red"></span>
+                                        221.143.23.34
+                                    </div>
+                                    <div class="services-list">
+                                        <span>Ping</span>
+                                        <span>3389</span>
+                                        <span>80</span>
+                                        <span>storage</span>
+                                    </div>
+                                </div>
+                                <div class="card-middle">
+                                    <div class="traffic-wrap">
+                                        <span class="traffic-title-in">IN</span>
+                                        <span>177.79 Mbps</span>
+                                    </div>
+                                    <div class="traffic-wrap">
+                                        <span class="traffic-title-out">OUT</span>
+                                        <span>177.79 Mbps</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">CPU</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">Memory</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">Disk</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <div class="card-top">
+                                    <div class="ip">
+                                        <span class="state-circle bg-red"></span>
+                                        221.143.23.34
+                                    </div>
+                                    <div class="services-list">
+                                        <span>Ping</span>
+                                        <span>3389</span>
+                                        <span>80</span>
+                                        <span>storage</span>
+                                    </div>
+                                </div>
+                                <div class="card-middle">
+                                    <div class="traffic-wrap">
+                                        <span class="traffic-title-in">IN</span>
+                                        <span>177.79 Mbps</span>
+                                    </div>
+                                    <div class="traffic-wrap">
+                                        <span class="traffic-title-out">OUT</span>
+                                        <span>177.79 Mbps</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">CPU</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">Memory</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="width-10 progress-title">Disk</div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar"></div>
+                                        <span class="progress-text">10%</span>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

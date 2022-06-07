@@ -118,19 +118,29 @@
                     <div class="board">
                         <div class="flex">
                             <div class="ui-wrap">
-                                <a href="#none">리스트뷰</a>
-                                <a href="#none">카드뷰</a>
-                                <a href="#none">정상</a>
-                                <a href="#none">비정상</a>
-                                <a href="#none">전체</a>
-                                <a href="#none">미등록</a>
+                                <a href="#none" class="active">리스트뷰</a>
+                                <a href="#none" class="mr-20">카드뷰</a>
+                                <a href="#none" class="btn-state btn-state-1">정상</a>
+                                <a href="#none" class="btn-state btn-state-2">비정상</a>
+                                <a href="#none" class="btn-state btn-state-3">전체</a>
+                                <a href="#none" class="btn-state btn-state-4">미등록</a>
                             </div>
                             <div class="search">
-                                <input type="search">
+                                <input type="search" placeholder="검색 : ip, tag">
                                 <button type="button">검색</button>
                             </div>
                         </div>                        
                         <table>
+                            <colgroup>
+                            <col width="5%">
+                            <col width="13.5%">
+                            <col width="13.5%">
+                            <col width="13.5%">
+                            <col width="13.5%">
+                            <col width="13.5%">
+                            <col width="13.5%">
+                            <col width="13.5%">
+                            </colgroup>
                             <thead>
                                 <tr>
                                     <th>상태</th>
@@ -145,14 +155,48 @@
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td></td>
+                                    <td class="text-center">
+                                        <div class="state-circle bg-red"></div>
+                                    </td>
                                     <td>221.143.23.34</td>
                                     <td></td>
-                                    <td></td>
-                                    <td></td>
-                                    <td></td>
-                                    <td></td>
-                                    <td></td>
+                                    <td>
+                                        <div class="progress-bar-wrap">
+                                            <div class="progress-bar"></div>
+                                            <span class="progress-text">10%</span>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="progress-bar-wrap">
+                                            <div class="progress-bar"></div>
+                                            <span class="progress-text">10%</span>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="progress-bar-wrap">
+                                            <div class="progress-bar"></div>
+                                            <span class="progress-text">10%</span>
+                                        </div>
+                                    </td>
+                                    <td class="text-left">
+                                        <div class="traffic-wrap mb-4">
+                                            <span class="traffic-title-in">IN</span>
+                                            <span>177.79 Mbps</span>
+                                        </div>
+                                        <div class="traffic-wrap">
+                                            <span class="traffic-title-out">OUT</span>
+                                            <span>177.79 Mbps</span>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="services-list">
+                                            <span>Ping</span>
+                                            <span>3389</span>
+                                            <span>80</span>
+                                            <span>storage</span>
+
+                                        </div>
+                                    </td>
                                 </tr>
                             </tbody>
                         </table>
