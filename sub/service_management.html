@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>마이페이지 | 호스트센터</title>
+    <link rel="stylesheet" href="../css/common.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <nav class="nav">
+
+            <ul class="dep1">
+                <li>
+                    <h1 class="logo">HOST<br>CENTER</h1>
+                </li>
+                <li>
+                    <a href="#none"> Dashboard</a>
+                    <ul class="dep2">
+                        <li><a href="#none">요금 대시보드</a></li>
+                        <li><a href="#none">콘솔 대시보드</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#none" class="active">Console</a>
+                    <ul class="dep2">
+                        <li>
+                            <a href="#none">모니터링</a>
+                            <ul class="dep3">
+                                <li><a href="#none">실시간 모니터링</a></li>
+                                <li><a href="#none">모니터링 설정변경</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#none">트래픽</a></li>
+                        <li><a href="#none">네임서버 관리</a></li>
+                        <li><a href="#none">리포팅</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#none">Mypage</a>
+                    <ul class="dep2">
+                        <li>
+                            <a href="#none">요금관리</a>
+                            <ul class="dep3">
+                                <li><a href="#none">청구서 관리</a></li>
+                                <li><a href="#none">납부내역 관리</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#none">서비스관리</a></li>
+                        <li>
+                            <a href="#none">그룹관리</a>
+                            <ul class="dep3">
+                                <li><a href="#none">청구 그룹</a></li>
+                                <li><a href="#none">콘솔 그룹</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#none">지원센터</a>
+                    <ul class="dep2">
+                        <li><a href="#none">문의하기</a></li>
+                        <li><a href="#none">방문예약</a></li>
+                        <li><a href="#none">작업의뢰서</a></li>
+                        <li><a href="#none">문의내역</a></li>
+                        <li><a href="#none">공지사항</a></li>
+                        <li><a href="#none">보안뉴스</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <div class="main-cont">
+            <header class="header">
+                <div class="flex">
+                    <div class="btn-nav-toggle nav-hide">
+                        <a href="#none" class="hide-font">
+                            메뉴열기
+                            <span class="toggle-icon"></span>
+                            <span class="toggle-icon"></span>
+                        </a>
+                    </div>
+                    <h2>서비스 관리</h2>
+                </div>
+                <div class="flex">
+                    <div class="menu-icon">
+                        <a href="#none" class="user-info hide-font">내정보</a>
+
+                        <div class="toggle-box user-info hidden">
+                            <div class="user-name">(주)에이플러스교육원님</div>
+                            <div class="btn-center">
+                                <button type="button" class="btn-red">로그아웃</button>
+                                <button type="button">계정관리</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-icon">
+                        <a href="#none" class="alarm hide-font">알람내역</a>
+
+                        <div class="toggle-box alarm hidden">
+                            <ul>
+                                <li><a href="#none">알람1</a></li>
+                            </ul>
+                            <a href="#none" class="btn-inquiry-details">나의 문의내역</a>
+                        </div>
+                    </div>
+                    <div class="menu-icon">
+                        <a href="#none" class="quick-menu hide-font">바로가기 메뉴</a>
+
+                        <ul class="toggle-box quick-menu hidden">
+                            <li><a href="#none">호스트센터</a></li>
+                            <li><a href="#none">누리클라우드</a></li>
+                            <li><a href="#none">클라우드 콘솔</a></li>
+                            <li><a href="#none">회사소개</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </header>
+            <main class="main">
+                <section class="board-table-wrap">
+                    <div class="board">
+                        <div class="btn-tab-wrap">
+                            <a href="#none" class="btn-tab active">IDC <span class="count">10</span></a>
+                            <a href="#none" class="btn-tab">AWS <span class="count">-</span></a>
+                            <a href="#none" class="btn-tab">NCP <span class="count">-</span></a>
+                            <a href="#none" class="btn-tab">SSL <span class="count">-</span></a>
+                        </div>
+                        <div class="tab-area">
+                            <h3>서버호스팅 상세현황</h3>
+                            <div class="btn-right">
+                                <input type="text" placeholder="검색">
+                                <button type="button">검색</button>
+                            </div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>서비스</th>
+                                        <th>IP</th>
+                                        <th>구매유형</th>
+                                        <th>신청일</th>
+                                        <th>만기일</th>
+                                        <th>정보</th>
+                                        <th>월 비용</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>서버월이용룡</td>
+                                        <td>221.143.23.35</td>
+                                        <td>코로케이션</td>
+                                        <td>2022-01-01</td>
+                                        <td>2022-01-01</td>
+                                        <td><button type="button">상세정보</button></td>
+                                        <td>11.000원</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <div class="popup-wrap">
+        <div class="modal">
+            <a href="#none" class="btn-modal-close hide-font">팝업창닫기</a>
+            <div class="popup-cont-wrap">
+                <h4>서비스 상세정보</h4>
+
+                <h5>서버 기본정보</h5>
+                <table class="mb-30 border-TB">
+                    <colgroup>
+                        <col width="15%">
+                        <col width="30%">
+                        <col width="15%">
+                        <col width="30%">
+                    </colgroup>
+                    <tr>
+                        <th>개통일</th>
+                        <td>2022-01-01</td>
+                        <th>만기일</th>
+                        <td>2022-12-31</td>
+                    </tr>
+                    <tr>
+                        <th>서버명</th>
+                        <td>L4스위치</td>
+                        <th>IP</th>
+                        <td>221.143.23.35</td>
+                    </tr>
+                    <tr>
+                        <th>OS</th>
+                        <td>Etc</td>
+                        <th>신청유형</th>
+                        <td>임대</td>
+                    </tr>
+                    <tr>
+                        <th>서버 월비용</th>
+                        <td>0원</td>
+                        <th rowspan="3">총 월 비용</th>
+                        <td rowspan="3">0원</td>
+                    </tr>
+                    <tr>
+                        <th>추가 하드웨어 총비용</th>
+                        <td>0원</td>
+                    </tr>
+                    <tr>
+                        <th>부가서비스 총비용</th>
+                        <td>0원</td>
+                    </tr>
+                </table>
+
+                <h5>기본 하드웨어 정보</h5>
+                <table class="mb-30 border-TB">
+                    <colgroup>
+                        <col width="15%">
+                        <col width="30%">
+                        <col width="15%">
+                        <col width="30%">
+                    </colgroup>
+                    <tr>
+                        <th>CPU</th>
+                        <td>Colocation CPU 1개</td>
+                        <th>HDD</th>
+                        <td>Colocation HDD 1개</td>
+                    </tr>
+                    <tr>
+                        <th>RAM</th>
+                        <td>Colocation RAM 1개</td>
+                        <th>기타</th>
+                        <td></td>
+                    </tr>
+                </table>
+
+                <h5>추가 하드웨어 정보</h5>
+                <table class="mb-30 border-TB">
+                    <thead>
+                        <tr>
+                            <th>종류</th>
+                            <th>세부정보</th>
+                            <th>수량</th>
+                            <th>월 비용</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="4">데이터가 존재하지 않습니다.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h5>부가서비스 정보</h5>
+                <table class="mb-30 border-TB">
+                    <thead>
+                        <tr>
+                            <th>종류</th>
+                            <th>세부정보</th>
+                            <th>수량</th>
+                            <th>월 비용</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="4">데이터가 존재하지 않습니다.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h5>서버리스트</h5>
+                <table class="mb-30 border-TB">
+                    <colgroup>
+                        <col width="5%">
+                        <col width="50%">
+                        <col width="15%">
+                        <col width="15%">
+                        <col width="15%">
+                    </colgroup>
+                    <thead>
+                        <tr>
+                            <th>번호</th>
+                            <th>서버명</th>
+                            <th>IP</th>
+                            <th>개통일</th>
+                            <th>상태</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>HP DL60 Gen9 (8Core, 8G, 1TB) - MCCS-active</td>
+                            <td>221.143.23.46</td>
+                            <td>2022-01-01</td>
+                            <td>진행중</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="btn-center">
+                    <button type="button">확인</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

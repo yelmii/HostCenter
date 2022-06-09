@@ -75,7 +75,13 @@
         <div class="main-cont">
             <header class="header">
                 <div class="flex">
-                    <div class="btn-nav-toggle"><a href="#none" class="hide-font">메뉴열기</a></div>
+                    <div class="btn-nav-toggle nav-hide">
+                        <a href="#none" class="hide-font">
+                            메뉴열기
+                            <span class="toggle-icon"></span>
+                            <span class="toggle-icon"></span>
+                        </a>
+                    </div>
                     <h2>대시보드</h2>
                 </div>
                 <div class="flex">
@@ -123,15 +129,17 @@
                                 <a href="#none" class="btn-semicircle-r">byte</a>
                             </div>
                         </div>
-                        <div class="ip-search-wrap">
-                            <div class="ip-search">
-                                <span class="ip"><span>221.143.23.34</span> <a href="#none" class="btn-ip-del"><img src="../images/icon_close.png" alt="닫기"></a></span>
-                                <input type="text">
-                                <a class="btn-select-toggle"></a>
+                        <div class="board-cont">
+                            <div class="ip-search-wrap">
+                                <div class="ip-search">
+                                    <span class="ip"><span>221.143.23.34</span> <a href="#none" class="btn-ip-del"><img src="../images/icon_close.png" alt="닫기"></a></span>
+                                    <input type="text">
+                                    <a class="btn-select-toggle"></a>
+                                </div>
+                                <button type="button" class="btn-primary">적용</button>
                             </div>
-                            <button type="button" class="btn-primary">적용</button>
+                            <div class="graph">그래프삽입</div>
                         </div>
-                        <div class="graph"></div>
                     </div>
                 </section>
                 <div class="flex">
@@ -139,72 +147,73 @@
                         <div class="board min-height-300px">
                             <div class="board-title-wrap">
                                 <h3 class="board-tit">문의 내역 알림</h3>
-                                <a href="#none" class="hover-primary">나의 문의내역 바로가기</a>
+                                <a href="#none" class="btn-more">나의 문의내역 바로가기</a>
                             </div>
-
-                            <table>
-                                <thead>
-                                    <tr>
-                                        <th>제목</th>
-                                        <th>시간</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td><a href="#none" class="hover-primary">문의내역리스트</a></td>
-                                        <td>2022.04.13 01:20</td>
-                                    </tr>
-                                    <tr>
-                                        <td><a href="#none" class="hover-primary">문의내역리스트</a></td>
-                                        <td>2022.04.13 01:20</td>
-                                    </tr>
-                                    <tr>
-                                        <td><a href="#none" class="hover-primary">문의내역리스트</a></td>
-                                        <td>2022.04.13 01:20</td>
-                                    </tr>
-                                    <tr>
-                                        <td><a href="#none" class="hover-primary">문의내역리스트</a></td>
-                                        <td>2022.04.13 01:20</td>
-                                    </tr>
-                                    
-                                </tbody>
-                            </table>
+                            <div class="board-cont">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>제목</th>
+                                            <th>시간</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><a href="#none" class="hover-primary">문의내역리스트</a></td>
+                                            <td>2022.04.13 01:20</td>
+                                        </tr>
+                                        <tr>
+                                            <td><a href="#none" class="hover-primary">문의내역리스트</a></td>
+                                            <td>2022.04.13 01:20</td>
+                                        </tr>
+                                        <tr>
+                                            <td><a href="#none" class="hover-primary">문의내역리스트</a></td>
+                                            <td>2022.04.13 01:20</td>
+                                        </tr>
+                                        <tr>
+                                            <td><a href="#none" class="hover-primary">문의내역리스트</a></td>
+                                            <td>2022.04.13 01:20</td>
+                                        </tr>
+                                        
+                                    </tbody>
+                                </table>
+                            </div>
 
                         </div>
                         <div class="board min-height-300px">
                             <div class="board-title-wrap">
                                 <h3 class="board-tit">공지사항</h3>
-                                <a href="#none" class="hover-primary">공지사항 바로가기</a>
+                                <a href="#none" class="btn-more">공지사항 바로가기</a>
                             </div>
-
-                            <table>
-                                <thead>
-                                    <tr>
-                                        <th>제목</th>
-                                        <th>시간</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td><a href="#none" class="hover-primary">오미크론 변이로 인한 재택근무</a></td>
-                                        <td>2022.04.13 01:20</td>
-                                    </tr>
-                                    <tr>
-                                        <td><a href="#none" class="hover-primary">오미크론 변이로 인한 재택근무</a></td>
-                                        <td>2022.04.13 01:20</td>
-                                    </tr>
-                                    <tr>
-                                        <td><a href="#none" class="hover-primary">오미크론 변이로 인한 재택근무</a></td>
-                                        <td>2022.04.13 01:20</td>
-                                    </tr>
-                                    <tr>
-                                        <td><a href="#none" class="hover-primary">오미크론 변이로 인한 재택근무</a></td>
-                                        <td>2022.04.13 01:20</td>
-                                    </tr>
-                                    
-                                </tbody>
-                            </table>
-
+                            <div class="board-cont">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>제목</th>
+                                            <th>시간</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><a href="#none" class="hover-primary">오미크론 변이로 인한 재택근무</a></td>
+                                            <td>2022.04.13 01:20</td>
+                                        </tr>
+                                        <tr>
+                                            <td><a href="#none" class="hover-primary">오미크론 변이로 인한 재택근무</a></td>
+                                            <td>2022.04.13 01:20</td>
+                                        </tr>
+                                        <tr>
+                                            <td><a href="#none" class="hover-primary">오미크론 변이로 인한 재택근무</a></td>
+                                            <td>2022.04.13 01:20</td>
+                                        </tr>
+                                        <tr>
+                                            <td><a href="#none" class="hover-primary">오미크론 변이로 인한 재택근무</a></td>
+                                            <td>2022.04.13 01:20</td>
+                                        </tr>
+                                        
+                                    </tbody>
+                                </table>
+                            </div>
                         </div>
                     </section>
                     <section class="monitoring width-50">
@@ -216,39 +225,39 @@
                                 <a href="#none" class="btn-tab active">현재이슈</a>
                                 <a href="#none" class="btn-tab">모든이슈</a>
                             </div>
-
-                            <table class="mb-10">
-                                <thead>
-                                    <tr>
-                                        <th>IP/Tag</th>
-                                        <th>이슈</th>
-                                        <th>다운시간</th>
-                                        <th>지속시간</th>
-                                        <th>상태</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>221.143.23.49</td>
-                                        <td>80</td>
-                                        <td>2022-05-30 / 11:26:49</td>
-                                        <td>2022-05-30 / 11:29</td>
-                                        <td>해결</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-
-                            <div class="pager">
-                                <ul>
-                                    <li><a href="#none" class="prev">다음</a></li>
-                                    <li><a href="#none">1</a></li>
-                                    <li><a href="#none">2</a></li>
-                                    <li><a href="#none">3</a></li>
-                                    <li><a href="#none">4</a></li>
-                                    <li><a href="#none">5</a></li>
-                                    <li><a href="#none">...</a></li>
-                                    <li><a href="#none" class="next">이전</a></li>
-                                </ul>
+                            <div class="board-cont">
+                                <table class="mb-10">
+                                    <thead>
+                                        <tr>
+                                            <th>IP/Tag</th>
+                                            <th>이슈</th>
+                                            <th>다운시간</th>
+                                            <th>지속시간</th>
+                                            <th>상태</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>221.143.23.49</td>
+                                            <td>80</td>
+                                            <td>2022-05-30 / 11:26:49</td>
+                                            <td>2022-05-30 / 11:29</td>
+                                            <td>해결</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <div class="pager">
+                                    <ul>
+                                        <li><a href="#none" class="prev">다음</a></li>
+                                        <li><a href="#none">1</a></li>
+                                        <li><a href="#none">2</a></li>
+                                        <li><a href="#none">3</a></li>
+                                        <li><a href="#none">4</a></li>
+                                        <li><a href="#none">5</a></li>
+                                        <li><a href="#none">...</a></li>
+                                        <li><a href="#none" class="next">이전</a></li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                     </section>
