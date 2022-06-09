@@ -38,10 +38,11 @@ body {
   width: 100%;
   min-width: 1200px;
   color: #333;
-  font-family: 'SpoqaSanSansNeo', sans-serif;
+  font-family: "SpoqaSanSansNeo", sans-serif;
   font-weight: 300;
   line-height: 130%;
-  letter-spacing: -1px;
+  box-sizing: border-box;
+  overflow-x: hidden;
 }
 
 img {
@@ -75,6 +76,7 @@ h5,
 h6 {
   font-size: 16px;
   font-weight: normal;
+  letter-spacing: -1px;
 }
 
 p {
@@ -86,27 +88,27 @@ p {
 }
 
 input::placeholder {
-  font-family: 'SpoqaSanSansNeo', sans-serif;
+  font-family: "SpoqaSanSansNeo", sans-serif;
   font-weight: 300;
 }
 
 input:-ms-input-placeholder {
-  font-family: 'SpoqaSanSansNeo', sans-serif;
+  font-family: "SpoqaSanSansNeo", sans-serif;
   font-weight: 300;
 }
 
 input::-webkit-input-placeholder {
-  font-family: 'SpoqaSanSansNeo', sans-serif;
+  font-family: "SpoqaSanSansNeo", sans-serif;
   font-weight: 300;
 }
 
 input {
-  font-family: 'SpoqaSanSansNeo', sans-serif;
+  font-family: "SpoqaSanSansNeo", sans-serif;
   font-weight: 300;
 }
 
 textarea {
-  font-family: 'SpoqaSanSansNeo', sans-serif;
+  font-family: "SpoqaSanSansNeo", sans-serif;
   font-weight: 300;
   padding: 10px;
   border-radius: 4px;
@@ -115,12 +117,12 @@ textarea {
 }
 
 textarea::placeholder {
-  font-family: 'SpoqaSanSansNeo', sans-serif;
+  font-family: "SpoqaSanSansNeo", sans-serif;
   font-weight: 300;
 }
 
 select {
-  font-family: 'SpoqaSanSansNeo', sans-serif;
+  font-family: "SpoqaSanSansNeo", sans-serif;
   font-weight: 300;
 }
 
@@ -323,6 +325,14 @@ input[type="number"].width-100 {
   background: #28a745;
 }
 
+.bg-blue-0 {
+  background: #dce6f1;
+}
+
+.bg-blue {
+  background: #2882f0;
+}
+
 .bg-gray-0 {
   background: #f5f5f5;
 }
@@ -400,6 +410,10 @@ h2 {
 h3.board-tit {
   font-size: 18px;
   font-weight: 500;
+}
+
+.weight-400 {
+  font-weight: 400;
 }
 
 .weight-500 {

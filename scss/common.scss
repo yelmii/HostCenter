@@ -7,15 +7,11 @@
 @import "components/button";
 @import "components/nav";
 @import "components/table";
+@import "components/popup";
 
+@import "layout/responsive";
 @import "layout/header";
 @import "layout/main";
 @import "layout/footer";
 
-.wrap{
-    width: 100%;
-    display: flex;
-    .main-cont{
-        width: calc(100% - 230px);
-    }
-}
+

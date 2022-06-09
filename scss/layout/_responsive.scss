@@ -1,0 +1,61 @@
+@include tablet {
+  .wrap {
+    width: 100vw;
+    .nav {
+      position: absolute;
+      top: 61px;
+      left: -100%;
+      z-index: 30;
+      width: 100%;
+      background: $color-modal;
+      ul.dep1,
+      ul.dep2 {
+        height: calc(100vh - 61px);
+      }
+    }
+    .main-cont {
+      width: 100%;
+      .header .btn-nav-toggle {
+        a {
+          background: #fff;
+          position: relative;
+          span.toggle-icon {
+            position: absolute;
+            @include centerX;
+            top: 25px;
+            left: 50%;
+            display: block;
+            width: 26px;
+            height: 2px;
+            background: #333;
+
+            transition: 0.3s;
+          }
+          span.toggle-icon:last-child {
+            top: 35px;
+          }
+        }
+        &.nav-hide {
+          a {
+            span.toggle-icon {
+              top: 50%;
+              transform: translate(-50%, -50%) rotate(45deg);
+            }
+            span.toggle-icon:last-child {
+              transform: translate(-50%, -50%) rotate(-45deg);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@include desktop {
+  .wrap {
+    width: 100vw;
+    display: flex;
+  }
+  .main-cont {
+    width: calc(100% - 230px);
+  }
+}

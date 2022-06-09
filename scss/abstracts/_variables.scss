@@ -14,7 +14,7 @@ $color-gray-4: #717171;
 $color-red-0: #f8dad4;
 $color-red: #dc3545;
 $color-blue-green: #17a2b8;
-$color-blue-0: #c2daf5;
+$color-blue-0: #dce6f1;
 $color-blue: #2882f0;
 $color-green: #28a745;
 $color-yellow-0: #ffff00;
@@ -24,3 +24,11 @@ $color-modal-1: rgba(0,0,0,.3);
 
 $color-google: #4285F4;
 $color-naver: #2DB400;
+
+$color-modal: rgba(0,0,0,.6);
+
+
+//break points
+$breakpoint-mobile: 335px;
+$breakpoint-tablet: 758px;
+$breakpoint-desktop: 1024px;

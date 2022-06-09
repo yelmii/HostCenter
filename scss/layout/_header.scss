@@ -15,6 +15,12 @@
       background: url(../images/icon_arrow.png) no-repeat center;
       background-size: 26px;
       transform: rotate(180deg);
+      .toggle-icon{
+        display: none;
+      }
+    }
+    &.nav-hide{
+      a{transform: rotate(360deg);}
     }
   }
   

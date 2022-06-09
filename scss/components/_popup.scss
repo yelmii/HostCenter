@@ -1,0 +1,44 @@
+.popup-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: none;
+  .modal {
+    height: 100%;
+    background: $color-modal;
+    .popup-cont-wrap {
+      @include centerXY;
+      position: absolute;
+      @include grayScrollbar;
+      overflow-y: auto;
+      width: 50%;
+      height: 90%;
+      background: #fff;
+      padding: 30px;
+
+      h4 {
+        font-size: 26px;
+        text-align: center;
+        padding: 20px;
+        margin-bottom: 30px;
+        border-bottom: 1px solid $color-gray-2;
+      }
+      h5 {
+        margin-bottom: 10px;
+        font-weight: 300;
+      }
+    }
+
+    .btn-modal-close {
+      display: block;
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      @include closeIcon(2px, 36px);
+    }
+  }
+}
