@@ -7,30 +7,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>마이페이지 | 호스트센터</title>
     <link rel="stylesheet" href="../css/common.css">
+    <script src=" https://code.jquery.com/jquery-3.6.0.min.js"></script>
 </head>
 
 <body>
     <div class="wrap">
-        <nav class="nav">
+        <nav id="nav" class="nav ">
 
             <ul class="dep1">
                 <li>
                     <h1 class="logo">HOST<br>CENTER</h1>
                 </li>
                 <li>
-                    <a href="#none"> Dashboard</a>
-                    <ul class="dep2">
+                    <a href="#none" id="dep1_1" onclick="navShow(1)"> Dashboard</a>
+                    <ul id="dep2_1" class="dep2">
                         <li><a href="#none">요금 대시보드</a></li>
-                        <li><a href="#none">콘솔 대시보드</a></li>
+                        <li><a href="../sub/main.html">콘솔 대시보드</a></li>
                     </ul>
                 </li>
                 <li>
-                    <a href="#none" class="active">Console</a>
-                    <ul class="dep2">
+                    <a href="#none" id="dep1_2" onclick="navShow(2)">Console</a>
+                    <ul id="dep2_2" class="dep2">
                         <li>
                             <a href="#none">모니터링</a>
                             <ul class="dep3">
-                                <li><a href="#none">실시간 모니터링</a></li>
+                                <li><a href="../sub/list_view.html">실시간 모니터링</a></li>
                                 <li><a href="#none">모니터링 설정변경</a></li>
                             </ul>
                         </li>
@@ -40,8 +41,8 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="#none">Mypage</a>
-                    <ul class="dep2">
+                    <a href="#none" id="dep1_3" onclick="navShow(3)">Mypage</a>
+                    <ul id="dep2_3" class="dep2">
                         <li>
                             <a href="#none">요금관리</a>
                             <ul class="dep3">
@@ -49,7 +50,7 @@
                                 <li><a href="#none">납부내역 관리</a></li>
                             </ul>
                         </li>
-                        <li><a href="#none">서비스관리</a></li>
+                        <li><a href="../sub/service_management.html">서비스관리</a></li>
                         <li>
                             <a href="#none">그룹관리</a>
                             <ul class="dep3">
@@ -60,22 +61,23 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="#none">지원센터</a>
-                    <ul class="dep2">
-                        <li><a href="#none">문의하기</a></li>
+                    <a href="#none" id="dep1_4" class="active" onclick="navShow(4)">지원센터</a>
+                    <ul id="dep2_4" class="dep2">
+                        <li><a href="../sub/board_create.html">문의하기</a></li>
                         <li><a href="#none">방문예약</a></li>
                         <li><a href="#none">작업의뢰서</a></li>
-                        <li><a href="#none">문의내역</a></li>
+                        <li><a href="../sub/board_list.html">문의내역</a></li>
                         <li><a href="#none">공지사항</a></li>
                         <li><a href="#none">보안뉴스</a></li>
                     </ul>
                 </li>
             </ul>
+
         </nav>
         <div class="main-cont">
             <header class="header">
                 <div class="flex">
-                    <div class="btn-nav-toggle nav-hide">
+                    <div id="navToggleBtn" class="btn-nav-toggle ">
                         <a href="#none" class="hide-font">
                             메뉴열기
                             <span class="toggle-icon"></span>
@@ -174,5 +176,6 @@
         </div>
     </div>
 </body>
+<script src="../js/common.js"></script>
 
 </html>

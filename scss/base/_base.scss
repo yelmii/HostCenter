@@ -83,6 +83,10 @@ p {
   visibility: hidden;
 }
 
+.display-none{
+  display: none;
+}
+
 //폼요소에 폰트적용
 input::placeholder {
   @include font();
@@ -239,3 +243,4 @@ input, select{
 .bg-gray-2{
   background: $color-gray-2;
 }
+

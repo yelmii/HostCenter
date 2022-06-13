@@ -4,13 +4,31 @@
     .nav {
       position: absolute;
       top: 61px;
-      left: -100%;
+      left: 0;
       z-index: 30;
       width: 100%;
-      background: $color-modal;
+      background-color: $color-modal;
+      opacity: 1;
+      transition: opacity .2s;
+      
       ul.dep1,
       ul.dep2 {
         height: calc(100vh - 61px);
+      }
+      ul.dep1{
+        left: 0;
+        transition: .2s;
+      }
+      &.nav-hide {
+        opacity: 0;
+        left: -100%;
+        ul.dep1{
+          left: -100%;
+        }
+        
+        ~ .main-cont {
+          width: 100%;
+        }
       }
     }
     .main-cont {
@@ -21,8 +39,9 @@
           position: relative;
           span.toggle-icon {
             position: absolute;
-            @include centerX;
-            top: 25px;
+            top: 50%;
+            transform: translate(-50%, -50%) rotate(45deg);
+
             left: 50%;
             display: block;
             width: 26px;
@@ -32,17 +51,17 @@
             transition: 0.3s;
           }
           span.toggle-icon:last-child {
-            top: 35px;
+            transform: translate(-50%, -50%) rotate(-45deg);
           }
         }
         &.nav-hide {
           a {
             span.toggle-icon {
-              top: 50%;
-              transform: translate(-50%, -50%) rotate(45deg);
+              @include centerX;
+              top: 25px;
             }
             span.toggle-icon:last-child {
-              transform: translate(-50%, -50%) rotate(-45deg);
+              top: 35px;
             }
           }
         }
@@ -56,6 +75,6 @@
     display: flex;
   }
   .main-cont {
-    width: calc(100% - 230px);
+    width: calc(100% - 250px);
   }
 }

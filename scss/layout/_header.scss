@@ -6,7 +6,7 @@
   .btn-nav-toggle {
     border-right: 1px solid $color-gray-3;
     width: 60px;
-      height: 60px;
+    height: 60px;
     a {
       width: 100%;
       height: 100%;
@@ -15,43 +15,60 @@
       background: url(../images/icon_arrow.png) no-repeat center;
       background-size: 26px;
       transform: rotate(180deg);
-      .toggle-icon{
+      .toggle-icon {
         display: none;
       }
+
+      &:hover {
+        background: url(../images/icon_arrow.png) no-repeat center $color-sub;
+        background-size: 26px;
+      }
     }
-    &.nav-hide{
-      a{transform: rotate(360deg);}
+    &.nav-hide {
+      a {
+        transform: rotate(360deg);
+      }
     }
   }
-  
+
   .menu-icon {
     width: 60px;
     height: 60px;
     position: relative;
     border-left: 1px solid $color-gray-3;
+
+    a:hover{
+      background-color: $color-sub;
+    }
     a.user-info {
       display: block;
       width: 100%;
       height: 100%;
-      background: url(../images/icon_user.png) no-repeat center;
+      background-image: url(../images/icon_user.png);
+      background-repeat: no-repeat;
+      background-position: center;
       background-size: 26px;
     }
     a.alarm {
-        display: block;
+      display: block;
       width: 100%;
       height: 100%;
-      background: url(../images/icon_alarm.png) no-repeat center;
+      background-image:url(../images/icon_alarm.png) ;
+      background-repeat: no-repeat;
+      background-position: center;
       background-size: 26px;
     }
     a.quick-menu {
-        display: block;
+      display: block;
       width: 100%;
       height: 100%;
-      background: url(../images/icon_quick_menu.png) no-repeat center;
+      background-image: url(../images/icon_quick_menu.png);
+      background-repeat: no-repeat;
+      background-position: center;
       background-size: 26px;
     }
 
-    .toggle-box{
+    .toggle-box {
       position: absolute;
       background: #fff;
       right: 0;
@@ -61,31 +78,32 @@
       justify-content: center;
       flex-direction: column;
       width: 250px;
-    
-      &.user-info{
+      z-index: 100;
+
+      &.user-info {
         padding: 26px 0;
 
-        .user-name{
+        .user-name {
           font-size: 18px;
           font-weight: 500;
           margin-bottom: 20px;
         }
       }
 
-      &.alarm{
-        ul{
+      &.alarm {
+        ul {
           width: 100%;
-          li a{
+          li a {
             display: block;
             width: 100%;
             padding: 10px;
-            &:hover{
+            &:hover {
               background: $color-gray-1;
             }
           }
-        } 
-        
-        .btn-inquiry-details{
+        }
+
+        .btn-inquiry-details {
           display: flex;
           justify-content: center;
           align-items: center;
@@ -94,22 +112,21 @@
           color: #fff;
           padding: 8px;
           font-size: 14px;
-          &:hover{
+          &:hover {
             background: $color-primary-dark;
           }
         }
-
       }
 
-      &.quick-menu{
+      &.quick-menu {
         width: 150px;
-        li{
+        li {
           width: 100%;
-          a{
+          a {
             display: block;
             width: 100%;
             padding: 10px;
-            &:hover{
+            &:hover {
               background: $color-gray-1;
             }
           }
@@ -118,4 +135,3 @@
     }
   }
 }
-

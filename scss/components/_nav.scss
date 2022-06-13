@@ -1,81 +1,113 @@
-.nav{
-    width: 230px;
+.nav {
+  width: 250px;
+  transition: .2s;
+  ul.dep1 {
+    position: relative;
+    ul.dep2 {
+      position: absolute;
+      top: 0;
+      right: 0;
+      transform: translateX(100%);
+      display: none;
+    }
+  }
+  
 
-    ul.dep1{
+  ul.dep1 {
+    background: $color-primary;
+    height: 100vh;
+    width: 80px;
+    > li {
+      height: 80px;
+      width: 80px;
+      h1.logo {
+        width: 100%;
+        height: 100%;
+        color: #fff;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      > a {
+        color: #fff;
+        width: 100%;
+        height: 100%;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        &.active {
+          background-color: $color-primary-dark;
+          ~ ul.dep2 {
+            display: block;
+            &.hide{
+              display: none;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  ul.dep2 {
+    background: #fff;
+    height: 100vh;
+    width: 170px;
+    padding: 10px 4px;
+    border-right: 1px solid $color-gray-3;
+    
+    > li {
+      font-size: 14px;
+      width: 100%;
+      margin: 4px 0;
+      a {
+        padding: 10px;
+        padding-left: 16px;
+        display: flex;
+        align-items: center;
+        border-radius: 4px;
+        width: 100%;
+        height: 100%;
         position: relative;
-        ul.dep2{
-            position: absolute;
-            top: 0;
-            right: 0;
-            transform: translateX(100%);
+        font-weight: 400;
+        &:hover {
+          background: $color-gray-1;
         }
+        &:after {
+          content: "";
+          display: block;
+          width: 4px;
+          height: 4px;
+          border-radius: 50%;
+          background: #333;
+          position: absolute;
+          left: 4px;
+          @include centerY;
+        }
+      }
     }
+  }
+  ul.dep3 {
+    margin-left: 10px;
+    li a:after {
+      width: 6px;
+      height: 2px;
+      border-radius: 4px;
+    }
+  }
 
-    ul.dep1{
-        background: $color-primary;
-        height: 100vh;
-        width: 80px;
-        >li{
-            height: 80px;
-            width: 80px;
-            h1.logo{
-                width: 100%;
-                height: 100%;
-                color: #Fff;
-                text-align: center;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-            }
-            >a{
-                color: #fff;
-                width: 100%;
-                height: 100%;
-                font-size: 14px;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                &.active{
-                    background-color: $color-primary-dark;
-                }
-            }
-        }
+  &.nav-hide{
+    width: 80px;
+    ul.dep1 ul.dep2{
+      display: none;
     }
-
-    ul.dep2{
-        background: #Fff;
-        height: 100vh;
-        width: 150px;
-        padding: 10px 4px;
-        border-right: 1px solid $color-gray-3;
-        >li{
-            width: 100%;
-            height: 40px;
-            margin: 4px 0;
-            a{
-                padding-left: 16px;
-                display: flex;
-                align-items: center;
-                border-radius: 4px;
-                width: 100%;
-                height: 100%;
-                position: relative;
-                font-weight: 400;
-                &:hover{
-                    background: $color-gray-1;
-                }
-                &:after{
-                    content: '';
-                    display: block;
-                    width: 4px;
-                    height: 4px;
-                    border-radius: 50%;
-                    background: #333;
-                    position: absolute;
-                    left: 4px;
-                    @include centerY;
-                }
-            }
-        }
+    ul.dep1 li a.active ~ ul.dep2{
+      display: none;
     }
+    ~.main-cont{
+      width: calc(100% - 80px);
+    }
+  }
 }
+

@@ -79,12 +79,14 @@ button {
 }
 .btn-round-primary{
   @extend .btn-basic;
-  color: $color-primary;
+  color: $color-gray-4;
   border-radius: 50px;
-  border: 1px solid $color-primary;
-  &:hover, &.active {
+  border: 1px solid $color-gray-4;
+  &:hover{
     background: $color-sub;
     color: $color-primary;
+  border: 1px solid $color-primary;
+
   }
   
 }

@@ -7,30 +7,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>마이페이지 | 호스트센터</title>
     <link rel="stylesheet" href="../css/common.css">
+    <script src=" https://code.jquery.com/jquery-3.6.0.min.js"></script>
 </head>
 
 <body>
     <div class="wrap">
-        <nav class="nav">
+        <nav id="nav" class="nav ">
 
             <ul class="dep1">
                 <li>
                     <h1 class="logo">HOST<br>CENTER</h1>
                 </li>
                 <li>
-                    <a href="#none"> Dashboard</a>
-                    <ul class="dep2">
+                    <a href="#none" id="dep1_1" onclick="navShow(1)"> Dashboard</a>
+                    <ul id="dep2_1" class="dep2">
                         <li><a href="#none">요금 대시보드</a></li>
-                        <li><a href="#none">콘솔 대시보드</a></li>
+                        <li><a href="../sub/main.html">콘솔 대시보드</a></li>
                     </ul>
                 </li>
                 <li>
-                    <a href="#none" class="active">Console</a>
-                    <ul class="dep2">
+                    <a href="#none" id="dep1_2" onclick="navShow(2)">Console</a>
+                    <ul id="dep2_2" class="dep2">
                         <li>
                             <a href="#none">모니터링</a>
                             <ul class="dep3">
-                                <li><a href="#none">실시간 모니터링</a></li>
+                                <li><a href="../sub/list_view.html">실시간 모니터링</a></li>
                                 <li><a href="#none">모니터링 설정변경</a></li>
                             </ul>
                         </li>
@@ -40,8 +41,8 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="#none">Mypage</a>
-                    <ul class="dep2">
+                    <a href="#none" id="dep1_3" class="active" onclick="navShow(3)">Mypage</a>
+                    <ul id="dep2_3" class="dep2">
                         <li>
                             <a href="#none">요금관리</a>
                             <ul class="dep3">
@@ -49,7 +50,7 @@
                                 <li><a href="#none">납부내역 관리</a></li>
                             </ul>
                         </li>
-                        <li><a href="#none">서비스관리</a></li>
+                        <li><a href="../sub/service_management.html">서비스관리</a></li>
                         <li>
                             <a href="#none">그룹관리</a>
                             <ul class="dep3">
@@ -60,22 +61,23 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="#none">지원센터</a>
-                    <ul class="dep2">
-                        <li><a href="#none">문의하기</a></li>
+                    <a href="#none" id="dep1_4"  onclick="navShow(4)">지원센터</a>
+                    <ul id="dep2_4" class="dep2">
+                        <li><a href="../sub/board_create.html">문의하기</a></li>
                         <li><a href="#none">방문예약</a></li>
                         <li><a href="#none">작업의뢰서</a></li>
-                        <li><a href="#none">문의내역</a></li>
+                        <li><a href="../sub/board_list.html">문의내역</a></li>
                         <li><a href="#none">공지사항</a></li>
                         <li><a href="#none">보안뉴스</a></li>
                     </ul>
                 </li>
             </ul>
+
         </nav>
         <div class="main-cont">
             <header class="header">
                 <div class="flex">
-                    <div class="btn-nav-toggle nav-hide">
+                    <div id="navToggleBtn" class="btn-nav-toggle ">
                         <a href="#none" class="hide-font">
                             메뉴열기
                             <span class="toggle-icon"></span>
@@ -123,18 +125,18 @@
                 <section class="board-table-wrap">
                     <div class="board">
                         <div class="btn-tab-wrap">
-                            <a href="#none" class="btn-tab active">IDC <span class="count">10</span></a>
-                            <a href="#none" class="btn-tab">AWS <span class="count">-</span></a>
-                            <a href="#none" class="btn-tab">NCP <span class="count">-</span></a>
-                            <a href="#none" class="btn-tab">SSL <span class="count">-</span></a>
+                            <a href="#none" class="btn-tab active" onclick="FnTab(this,1)">IDC <span class="count">10</span></a>
+                            <a href="#none" class="btn-tab" onclick="FnTab(this,2)">AWS <span class="count">-</span></a>
+                            <a href="#none" class="btn-tab" onclick="FnTab(this,3)">NCP <span class="count">-</span></a>
+                            <a href="#none" class="btn-tab" onclick="FnTab(this,4)">SSL <span class="count">-</span></a>
                         </div>
-                        <div class="tab-area">
+                        <div  class="tab-area">
                             <h3>서버호스팅 상세현황</h3>
                             <div class="btn-right">
                                 <input type="text" placeholder="검색">
                                 <button type="button">검색</button>
                             </div>
-                            <table>
+                            <table id="tab_1" class="tab">
                                 <thead>
                                     <tr>
                                         <th>서비스</th>
@@ -153,8 +155,62 @@
                                         <td>코로케이션</td>
                                         <td>2022-01-01</td>
                                         <td>2022-01-01</td>
-                                        <td><button type="button">상세정보</button></td>
+                                        <td><button type="button" onclick="FnPopupShow(1)">상세정보</button></td>
                                         <td>11.000원</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <table id="tab_2" class="tab">
+                                <thead>
+                                    <tr>
+                                        <th>서비스</th>
+                                        <th>IP</th>
+                                        <th>구매유형</th>
+                                        <th>신청일</th>
+                                        <th>만기일</th>
+                                        <th>정보</th>
+                                        <th>월 비용</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td colspan="6">목록이 없습니다.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <table id="tab_3" class="tab">
+                                <thead>
+                                    <tr>
+                                        <th>서비스</th>
+                                        <th>IP</th>
+                                        <th>구매유형</th>
+                                        <th>신청일</th>
+                                        <th>만기일</th>
+                                        <th>정보</th>
+                                        <th>월 비용</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td colspan="6">목록이 없습니다.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <table id="tab_4" class="tab">
+                                <thead>
+                                    <tr>
+                                        <th>서비스</th>
+                                        <th>IP</th>
+                                        <th>구매유형</th>
+                                        <th>신청일</th>
+                                        <th>만기일</th>
+                                        <th>정보</th>
+                                        <th>월 비용</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td colspan="6">목록이 없습니다.</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -164,9 +220,9 @@
             </main>
         </div>
     </div>
-    <div class="popup-wrap">
-        <div class="modal">
-            <a href="#none" class="btn-modal-close hide-font">팝업창닫기</a>
+    <div id="popup_1" class="popup-wrap">
+        <div  class="modal">
+            <a href="#none" class="btn-modal-close hide-font" onclick="FnPopupClose(1)">팝업창닫기</a>
             <div class="popup-cont-wrap">
                 <h4>서비스 상세정보</h4>
 
@@ -297,11 +353,12 @@
                     </tbody>
                 </table>
                 <div class="btn-center">
-                    <button type="button">확인</button>
+                    <button type="button" onclick="FnPopupClose(1)">확인</button>
                 </div>
             </div>
         </div>
     </div>
 </body>
+<script src="../js/common.js"></script>
 
 </html>

@@ -87,6 +87,10 @@ p {
   visibility: hidden;
 }
 
+.display-none {
+  display: none;
+}
+
 input::placeholder {
   font-family: "SpoqaSanSansNeo", sans-serif;
   font-weight: 300;
@@ -257,6 +261,7 @@ input[type="number"].width-100 {
 
 .max-height-300::-webkit-scrollbar {
   width: 4px;
+  height: 4px;
 }
 
 .max-height-300::-webkit-scrollbar-thumb {
