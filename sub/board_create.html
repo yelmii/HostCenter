@@ -7,7 +7,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>마이페이지 | 호스트센터</title>
     <link rel="stylesheet" href="../css/common.css">
+    <link href='https://cdn.jsdelivr.net/npm/froala-editor@latest/css/froala_editor.pkgd.min.css' rel='stylesheet' type='text/css' />
     <script src=" https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type='text/javascript' src='https://cdn.jsdelivr.net/npm/froala-editor@latest/js/froala_editor.pkgd.min.js'></script>
+
 </head>
 
 <body>
@@ -16,7 +19,9 @@
 
             <ul class="dep1">
                 <li>
-                    <h1 class="logo">HOST<br>CENTER</h1>
+                    <a href="../sub/main.html">
+                        <h1 class="logo">HOST<br>CENTER</h1>
+                    </a>
                 </li>
                 <li>
                     <a href="#none" id="dep1_1" onclick="navShow(1)"> Dashboard</a>
@@ -76,7 +81,7 @@
         </nav>
         <div class="main-cont">
             <header class="header">
-                <div class="flex">
+                <div class="flex m-width-100">
                     <div id="navToggleBtn" class="btn-nav-toggle ">
                         <a href="#none" class="hide-font">
                             메뉴열기
@@ -88,20 +93,21 @@
                 </div>
                 <div class="flex">
                     <div class="menu-icon">
-                        <a href="#none" class="user-info hide-font">내정보</a>
+                        <a href="#none" class="user-info hide-font" onclick="toggleBoxBtn(1)">내정보</a>
 
-                        <div class="toggle-box user-info hidden">
+                        <div id="toggleBox_1" class="toggle-box user-info hidden">
                             <div class="user-name">(주)에이플러스교육원님</div>
                             <div class="btn-center">
-                                <button type="button" class="btn-red">로그아웃</button>
+                                <button type="button" class="btn-red"
+                                    onclick="location.href='../login.html'">로그아웃</button>
                                 <button type="button">계정관리</button>
                             </div>
                         </div>
                     </div>
                     <div class="menu-icon">
-                        <a href="#none" class="alarm hide-font">알람내역</a>
+                        <a href="#none" class="alarm hide-font" onclick="toggleBoxBtn(2)">알람내역</a>
 
-                        <div class="toggle-box alarm hidden">
+                        <div id="toggleBox_2" class="toggle-box alarm hidden">
                             <ul>
                                 <li><a href="#none">알람1</a></li>
                             </ul>
@@ -109,9 +115,9 @@
                         </div>
                     </div>
                     <div class="menu-icon">
-                        <a href="#none" class="quick-menu hide-font">바로가기 메뉴</a>
+                        <a href="#none" class="quick-menu hide-font" onclick="toggleBoxBtn(3)">바로가기 메뉴</a>
 
-                        <ul class="toggle-box quick-menu hidden">
+                        <ul id="toggleBox_3" class="toggle-box quick-menu hidden">
                             <li><a href="#none">호스트센터</a></li>
                             <li><a href="#none">누리클라우드</a></li>
                             <li><a href="#none">클라우드 콘솔</a></li>
@@ -141,6 +147,7 @@
                             <a href="#none" class="btn-round-primary">관리자 추가</a>
                         </div>
                         <div class="flex">
+
                             <label>
                                 <span class="mr-8">서비스 유형</span>
                                 <select>
@@ -160,10 +167,15 @@
                             </select>
                             <input type="text" placeholder="제목을 입력하세요." class="width-50">
                         </div>
-                        <div class="text-editor"></div>
+                        <div class="mb-10">
+
+                            <div id="richTextEditor"></div>
+                        </div>
+
                         <div class="flex">
                             <input type="file" id="File" hidden>
-                            <span class="file-name width-20">파일을 선택하세요</span> <label for="File" class="btn-upfile">파일등록</label>
+                            <span class="file-name width-20">파일을 선택하세요</span> <label for="File"
+                                class="btn-upfile">파일등록</label>
                         </div>
                         <div class="info-wrap mb-10">
                             <p>※ 첨부파일은 최대 5개까지 첨부 가능합니다.</p>
@@ -177,5 +189,6 @@
     </div>
 </body>
 <script src="../js/common.js"></script>
+<script src="../js/richTextEditor.js"></script>
 
 </html>

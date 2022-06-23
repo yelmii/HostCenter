@@ -8,6 +8,7 @@
     <title>호스트센터 호스팅콘솔</title>
     <link rel="stylesheet" href="../css/common.css">
     <script src=" https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
 </head>
 
 <body>
@@ -16,7 +17,9 @@
 
             <ul class="dep1">
                 <li>
-                    <h1 class="logo">HOST<br>CENTER</h1>
+                    <a href="../sub/main.html">
+                        <h1 class="logo">HOST<br>CENTER</h1>
+                    </a>
                 </li>
                 <li>
                     <a href="#none" id="dep1_1" onclick="navShow(1)"> Dashboard</a>
@@ -26,7 +29,7 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="#none" id="dep1_2" onclick="navShow(2)">Console</a>
+                    <a href="#none" id="dep1_2" class="active" onclick="navShow(2)">Console</a>
                     <ul id="dep2_2" class="dep2">
                         <li>
                             <a href="#none">모니터링</a>
@@ -61,7 +64,7 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="#none" id="dep1_4" class="active" onclick="navShow(4)">지원센터</a>
+                    <a href="#none" id="dep1_4"  onclick="navShow(4)">지원센터</a>
                     <ul id="dep2_4" class="dep2">
                         <li><a href="../sub/board_create.html">문의하기</a></li>
                         <li><a href="#none">방문예약</a></li>
@@ -76,7 +79,7 @@
         </nav>
         <div class="main-cont">
             <header class="header">
-                <div class="flex">
+                <div class="flex m-width-100">
                     <div id="navToggleBtn" class="btn-nav-toggle ">
                         <a href="#none" class="hide-font">
                             메뉴열기
@@ -88,20 +91,20 @@
                 </div>
                 <div class="flex">
                     <div class="menu-icon">
-                        <a href="#none" class="user-info hide-font">내정보</a>
+                        <a href="#none" class="user-info hide-font" onclick="toggleBoxBtn(1)">내정보</a>
 
-                        <div class="toggle-box user-info hidden">
+                        <div id="toggleBox_1" class="toggle-box user-info hidden">
                             <div class="user-name">(주)에이플러스교육원님</div>
                             <div class="btn-center">
-                                <button type="button" class="btn-red">로그아웃</button>
+                                <button type="button" class="btn-red" onclick="location.href='../login.html'">로그아웃</button>
                                 <button type="button">계정관리</button>
                             </div>
                         </div>
                     </div>
                     <div class="menu-icon">
-                        <a href="#none" class="alarm hide-font">알람내역</a>
+                        <a href="#none" class="alarm hide-font" onclick="toggleBoxBtn(2)">알람내역</a>
 
-                        <div class="toggle-box alarm hidden">
+                        <div id="toggleBox_2" class="toggle-box alarm hidden">
                             <ul>
                                 <li><a href="#none">알람1</a></li>
                             </ul>
@@ -109,9 +112,9 @@
                         </div>
                     </div>
                     <div class="menu-icon">
-                        <a href="#none" class="quick-menu hide-font">바로가기 메뉴</a>
+                        <a href="#none" class="quick-menu hide-font" onclick="toggleBoxBtn(3)">바로가기 메뉴</a>
 
-                        <ul class="toggle-box quick-menu hidden">
+                        <ul id="toggleBox_3" class="toggle-box quick-menu hidden">
                             <li><a href="#none">호스트센터</a></li>
                             <li><a href="#none">누리클라우드</a></li>
                             <li><a href="#none">클라우드 콘솔</a></li>
@@ -126,12 +129,16 @@
                     <div class="board">
                         <div class="flex">
                             <div class="ui-wrap">
-                                <a href="#none" id="btnView_1" class="active" onclick="listView()">리스트뷰</a>
-                                <a href="#none" id="btnView_2" class="mr-20" onclick="cardView()">카드뷰</a>
-                                <a href="#none" class="btn-state btn-state-1">정상</a>
-                                <a href="#none" class="btn-state btn-state-2">비정상</a>
-                                <a href="#none" class="btn-state btn-state-3">전체</a>
-                                <a href="#none" class="btn-state btn-state-4">미등록</a>
+                                <span class="m-ui">
+                                    <a href="#none" id="btnView_1" class="active" onclick="listView()">리스트뷰</a>
+                                    <a href="#none" id="btnView_2" class="mr-20" onclick="cardView()">카드뷰</a>
+                                </span>
+                                <span class="m-ui">
+                                    <a href="#none" class="btn-state btn-state-1">정상</a>
+                                    <a href="#none" class="btn-state btn-state-2">비정상</a>
+                                    <a href="#none" class="btn-state btn-state-3">전체</a>
+                                    <a href="#none" class="btn-state btn-state-4">미등록</a>
+                                </span>
                             </div>
                             <div class="search">
                                 <input type="search" placeholder="검색 : ip, tag">

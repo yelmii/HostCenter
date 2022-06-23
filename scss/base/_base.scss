@@ -38,12 +38,13 @@
 }
 body {
   width: 100%;
-  min-width: 1200px;
+  min-width: 320px;
   color: #333;
   @include font();
   line-height: 130%;
   box-sizing: border-box;
-  overflow-x: hidden;
+  overflow-x: auto;
+  @include grayScrollbar;
 }
 img {
   border: 0;

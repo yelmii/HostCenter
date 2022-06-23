@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -7,39 +8,82 @@
     <title>호스트센터</title>
     <link rel="stylesheet" href="css/login.css">
     <script src=" https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="js/common.js"></script>
 </head>
+
 <body>
     <div class="wrap">
-        <h1 class="login-tit"><span class="logo">HOSTCENTER</span> 통합 로그인</h1>
-        <div class="flex mb-30">
-            <a href="#none" class="account-btn active">대표계정</a>
-            <a href="#none" class="account-btn">관리자</a>
-        </div>
-        <div class="login-input-wrap width-90">
-            <input type="text" class="width-100 mb-10" placeholder="대표계정">
-            <input type="password" class="width-100 mb-10" placeholder="비밀번호">
-            <label><input type="checkbox" class="mr-8"> 아이디 저장</label>
-        </div>
-        <div class="login-btn-wrap width-60">
-            <a href="#none" class="login-btn">로그인</a>
-            <a href="#none" class="login-btn login-google">구글  아이디로 로그인</a>
-            <a href="#none" class="login-btn login-naver">네이버 아이디로 로그인</a>
-        </div>
-        <div class="search-id width40 flex">
-            <a href="#none" class="hover-purple">아이디/비밀번호 찾기</a>
-            <a href="#none" class="hover-purple">회원가입</a>
-        </div>
+        <form action="#">
+            <h1 class="login-tit"><span class="logo">HOSTCENTER</span> 통합 로그인</h1>
+            <div class="flex mb-30">
+                <a href="#none" class="btn-tab account-btn active" onclick="FnTab(this,1)">대표계정</a>
+                <a href="#none" class="btn-tab account-btn" onclick="FnTab(this,2)">관리자</a>
+            </div>
+
+            <div id="tab_1" class="tab">
+                <div class="login-input-wrap width-90">
+                    <div class="mb-10">
+                        <input id="userId" type="text" class="width-100 " placeholder="대표계정" onfocus="removeWarning(this)" onkeydown="userEnterPress(event)">
+                        <div id="userIdWarningMsg" class="warning-msg-wrap display-none">
+                            <p class="warning-msg">아이디를 입력하세요</p>
+                        </div>
+                    </div>
+                    <div class="mb-10">
+                        <input id="userPw" type="password" class="width-100 " placeholder="비밀번호" onfocus="removeWarning(this)" onkeydown="userEnterPress(event)">
+                        <div id="userPwWarningMsg" class="warning-msg-wrap display-none">
+                            <p class="warning-msg">비밀번호를 입력하세요</p>
+                        </div>
+                    </div>
+                    <label><input type="checkbox" class="mr-8"> 아이디 저장</label>
+                </div>
+                <div class="login-btn-wrap width-60">
+                    <a href="#none" id="userLoginBtn" class="login-btn" onclick="FnUserLogin()">로그인</a>
+                    <a href="#none" class="login-btn login-google">구글 아이디로 로그인</a>
+                    <a href="#none" class="login-btn login-naver">네이버 아이디로 로그인</a>
+                </div>
+            </div>
+
+            <div id="tab_2" class="tab display-none">
+                <div class=" login-input-wrap width-90 ">
+                    <div class="mb-10">
+                        <input id="adminId" type="text" class="width-100 " placeholder="관리자계정" onfocus="removeWarning(this)" onkeydown="adminEnterPress(event)">
+                        <div id="adminIdWarningMsg" class="warning-msg-wrap display-none ">
+                            <p class="warning-msg">아이디를 입력하세요</p>
+                        </div>
+                    </div>
+
+                    <div class="mb-10">
+                        <input id="adminPw" type="password" class="width-100 " placeholder="비밀번호" onfocus="removeWarning(this)" onkeydown="adminEnterPress(event)">
+                        <div id="adminPwWarningMsg" class="warning-msg-wrap display-none">
+                            <p class="warning-msg">비밀번호를 입력하세요</p>
+                        </div>
+                    </div>
+
+                    <label><input type="checkbox" class="mr-8"> 아이디 저장</label>
+                </div>
+                <div class="login-btn-wrap width-60">
+                    <a href="#none" id="amdinLoginBtn" class="login-btn" onclick="FnAdminLogin()" >로그인</a>
+                    <a href="#none" class="login-btn login-google">구글 아이디로 로그인</a>
+                    <a href="#none" class="login-btn login-naver">네이버 아이디로 로그인</a>
+                </div>
+            </div>
+            <div class="search-id width40 flex">
+                <a href="#none" class="hover-purple">아이디/비밀번호 찾기</a>
+                <a href="#none" class="hover-purple">회원가입</a>
+            </div>
+        </form>
     </div>
     <div class="lang-wrap">
         <div class="current-lang">
-            <a href="#none">KO</a>
+            <a href="#none" onclick="toggleBoxBtn(1)">KO</a>
         </div>
-        <div class="other-lang hidden">
+        <div id="toggleBox_1" class="other-lang hidden">
             <a href="#none">ko</a>
             <a href="#none">en</a>
             <a href="#none">cn</a>
         </div>
     </div>
 </body>
+<script src="js/common.js"></script>
+<script src="js/login.js"></script>
+
 </html>

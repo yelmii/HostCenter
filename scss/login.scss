@@ -61,6 +61,9 @@ h1.login-tit {
     padding: 14px 16px;
     border: 1px solid $color-gray-2;
     border-radius: 4px;
+    &.warning{
+      border: 2px solid $color-red;
+    }
   }
 }
 
@@ -155,5 +158,13 @@ h1.login-tit {
         color: #fff;
         margin-bottom: 8px;
     }
+  }
+}
+
+.warning-msg-wrap{
+  padding: 4px 2px 0 2px;
+  p.warning-msg{
+    color: $color-red;
+    font-size: 12px;
   }
 }
