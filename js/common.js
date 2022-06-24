@@ -402,111 +402,6 @@ function FnTab(ele, idx) {
   $("#tab_" + idx).show();
 }
 
-//무한스크롤
-/* function createEle() {
-  for (let i = 1; i <= 5; i++) {
-    var listWrap = $("#listWrap");
-    var listLength = listWrap.children().length;
-    var html = `                                <li>
-        <span class="mr-8">05/07 10:00:00</span><span class="inquery-reply bg-red">1</span>
-        <div id="list_${i + listLength}" class="list">
-            <div class="list-click-area" onclick="FnToggleShowElement('#listDetail_1','#list_${
-              i + listLength
-            }')">
-                <span class="width-10">123456</span>
-                <span class="width-10">기술문의</span>
-                <span class="width-10">호스팅</span>
-                <span class="width-50 weight-500 list-tit">[호스트센터] 안티바이러스 이벤트 발생 - 심각도수준 :
-                    MEDIUM</span>
-                <span class="width-10">
-                    <span class="round-state bg-green weight-500">처리완료</span>
-                </span>
-                <span class="width-10"><img src="../images/icon_round_arrow.png"
-                        alt="상세보기"></span>
-
-            </div>
-            <div id="listDetail_1" class="list-detail-wrap display-none">
-                <div class="list-detail bg-gray-0">
-                    <div class="box">
-                        <span class="mr-20">
-                            <span class="mr-8">작성자</span>
-                        </span>
-                        <span class="mr-20">
-                            <span class="mr-8">연락처</span>
-                            <span class="weight-500">010-0000-0000</span>
-                        </span>
-                        <span class="mr-20">
-                            <span class="mr-8">이메일</span>
-                            <span class="weight-500">abc@naver.com</span>
-                        </span>
-                    </div>
-                    <p>이 경고는 호스트센터에서 제공하는 Sophos 안티바이러스 프로그램에 의해 생성되었습니다 아이피 : 221.143.23.53
-                        발생내용 : PUA가 감지됨: 'C:\Users\DefaultUser\Downloads\0110.exe'의 'XMRig
-                        Miner' 심각도 수준 : MEDIUM 발생시간 : 2022-05-07 09:57:55 확인 부탁드리며, 기타 다른 문의
-                        사항이
-                        있으시면 고객센터에서 자세한 안내 및 지원을 받으실 수 있습니다.</p>
-                </div>
-                <div class="list-answer-area">
-                    <p class="list-answer-tit">담당자 답변 <span
-                            class="list-answer-sub-tit">*담당자의 답변까지 시간이 걸릴 수 있습니다.</span></p>
-                    <div class="talk-area bg-blue-0">
-                        <p class="talk-name">담당자 이대범</p>
-                        <div class="talk-box-wrap">
-                            <p class="talk-box">(주)에이플러스교육원 고객님, 안녕하세요?
-                                호스트센터(주) 이대범입니다.
-
-                                221.143.23.50번 서버 sophos 관련 알림 메일안내 드립니다.
-
-                                해당 서버 sophos백신 업데이트로 인한 재부팅작업이 필요한상태입니다.
-
-                                재부팅 가능한 일정 기술지원으로 올려주시면 진행하도록 하겠습니다.
-
-                                확인 부탁드리며, 기타 다른 문의 사항이 있으시면 NMS에서
-
-                                기술문의를 통해 안내 및 지원을 받으실 수 있습니다.
-
-                                현재 코로나19의 확산세로 인하여 엔지니어 직원들의 안전을 위해 재택 근무를 시행함에 따라
-                                당분간 최소의 인원만이 IDC에 상주하게 됩니다.
-
-                                시스템장애를 제외한 일반적인 문의는 NMS에서 기술문의를
-                                통해 접수해 주셔야만 처리가 가능합니다.
-                                숙련된 엔지니어가 접수순으로 실시간 처리해 드리고 있으니 이용에 참고해주시기 바랍니다.
-
-                                코로나19 확산 방지를 위해 불가피한 상황이므로 고객님의 많은 양해를 부탁 드립니다. 감사합니다.</p>
-                            <div class="talk-date">01/11 10:00:00</div>
-                        </div>
-
-                    </div>
-                </div>
-                <div class="list-reply bg-gray-1">
-                    <div class="reply">
-                        <input type="text" class="width-50">
-                        <div class="right">
-                            <button type="button">댓글등록</button>
-                            <input type="file" id="File" hidden>
-                            <label for="File" class="btn-basic">파일등록</label>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </li>
-`;
-  }
-} */
-
-/* function infinityScroll(e) {
-  var scrollWrap = $("#scrollWrap");
-  scrollWrap.scroll(function (e) {
-    if (
-      $(scrollWrap).innerHeight() + $(scrollWrap).scrollTop() >=
-      $(scrollWrap).outerHeight()
-    )
-    //$(scrollWrap).scrollTop(100);
-  });
-}
-infinityScroll();
- */
 
 var html = "";
 var searchLogWrap = $("#searchLogWrap");
@@ -673,10 +568,117 @@ FnCheckCookie("popup_1");
 FnCheckCookie("popup_2");
 */
 
-var popupList = [];
-if(popupList != null && popupList.length() > 0){
-  for(i = 0 ; i <= popupList.length; i++){
-    FnCheckCookie("popup_" + i);
+var popupList = ['1','2'];
+if(popupList != null && $(popupList).length > 0){
+  for(i = 0 ; i <= $(popupList).length; i++){
+    FnCheckCookie("popup_" + i)
   }
 }
 
+
+
+
+//무한스크롤
+/* 
+function createEle() {
+  for (let i = 1; i <= 5; i++) {
+    var listWrap = $("#listWrap");
+    var listLength = listWrap.children().length;
+    var html = `                                <li>
+        <span class="mr-8">05/07 10:00:00</span><span class="inquery-reply bg-red">1</span>
+        <div id="list_${i + listLength}" class="list">
+            <div class="list-click-area" onclick="FnToggleShowElement('#listDetail_1','#list_${
+              i + listLength
+            }')">
+                <span class="width-10">123456</span>
+                <span class="width-10">기술문의</span>
+                <span class="width-10">호스팅</span>
+                <span class="width-50 weight-500 list-tit">[호스트센터] 안티바이러스 이벤트 발생 - 심각도수준 :
+                    MEDIUM</span>
+                <span class="width-10">
+                    <span class="round-state bg-green weight-500">처리완료</span>
+                </span>
+                <span class="width-10"><img src="../images/icon_round_arrow.png"
+                        alt="상세보기"></span>
+
+            </div>
+            <div id="listDetail_1" class="list-detail-wrap display-none">
+                <div class="list-detail bg-gray-0">
+                    <div class="box">
+                        <span class="mr-20">
+                            <span class="mr-8">작성자</span>
+                        </span>
+                        <span class="mr-20">
+                            <span class="mr-8">연락처</span>
+                            <span class="weight-500">010-0000-0000</span>
+                        </span>
+                        <span class="mr-20">
+                            <span class="mr-8">이메일</span>
+                            <span class="weight-500">abc@naver.com</span>
+                        </span>
+                    </div>
+                    <p>이 경고는 호스트센터에서 제공하는 Sophos 안티바이러스 프로그램에 의해 생성되었습니다 아이피 : 221.143.23.53
+                        발생내용 : PUA가 감지됨: 'C:\Users\DefaultUser\Downloads\0110.exe'의 'XMRig
+                        Miner' 심각도 수준 : MEDIUM 발생시간 : 2022-05-07 09:57:55 확인 부탁드리며, 기타 다른 문의
+                        사항이
+                        있으시면 고객센터에서 자세한 안내 및 지원을 받으실 수 있습니다.</p>
+                </div>
+                <div class="list-answer-area">
+                    <p class="list-answer-tit">담당자 답변 <span
+                            class="list-answer-sub-tit">*담당자의 답변까지 시간이 걸릴 수 있습니다.</span></p>
+                    <div class="talk-area bg-blue-0">
+                        <p class="talk-name">담당자 이대범</p>
+                        <div class="talk-box-wrap">
+                            <p class="talk-box">(주)에이플러스교육원 고객님, 안녕하세요?
+                                호스트센터(주) 이대범입니다.
+
+                                221.143.23.50번 서버 sophos 관련 알림 메일안내 드립니다.
+
+                                해당 서버 sophos백신 업데이트로 인한 재부팅작업이 필요한상태입니다.
+
+                                재부팅 가능한 일정 기술지원으로 올려주시면 진행하도록 하겠습니다.
+
+                                확인 부탁드리며, 기타 다른 문의 사항이 있으시면 NMS에서
+
+                                기술문의를 통해 안내 및 지원을 받으실 수 있습니다.
+
+                                현재 코로나19의 확산세로 인하여 엔지니어 직원들의 안전을 위해 재택 근무를 시행함에 따라
+                                당분간 최소의 인원만이 IDC에 상주하게 됩니다.
+
+                                시스템장애를 제외한 일반적인 문의는 NMS에서 기술문의를
+                                통해 접수해 주셔야만 처리가 가능합니다.
+                                숙련된 엔지니어가 접수순으로 실시간 처리해 드리고 있으니 이용에 참고해주시기 바랍니다.
+
+                                코로나19 확산 방지를 위해 불가피한 상황이므로 고객님의 많은 양해를 부탁 드립니다. 감사합니다.</p>
+                            <div class="talk-date">01/11 10:00:00</div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="list-reply bg-gray-1">
+                    <div class="reply">
+                        <input type="text" class="width-50">
+                        <div class="right">
+                            <button type="button">댓글등록</button>
+                            <input type="file" id="File" hidden>
+                            <label for="File" class="btn-basic">파일등록</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </li>
+`;
+  }
+} 
+
+function infinityScroll(e) {
+  var scrollWrap = $("#scrollWrap");
+  $(scrollWrap).scroll(function (e) {
+    if ($(e.target).innerHeight() + $(scrollWrap).scrollTop() >= $(e.target).outerHeight()){
+      $(scrollWrap).scrollTop(100);
+    }
+  });
+}
+infinityScroll();
+ */
