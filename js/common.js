@@ -402,7 +402,6 @@ function FnTab(ele, idx) {
   $("#tab_" + idx).show();
 }
 
-
 var html = "";
 var searchLogWrap = $("#searchLogWrap");
 var searchInput = $("#searchInput");
@@ -467,15 +466,15 @@ $(searchInput).focus(function (e) {
 });
 
 $(searchLogWrap).on({
-  mouseover :  function () {
+  mouseover: function () {
     $(searchLogWrap).show();
   },
-  mouseout : function(){
-    if($(searchInput).focusout()){
+  mouseout: function () {
+    if ($(searchInput).focusout()) {
       $(searchLogWrap).hide();
     }
-  }
-})
+  },
+});
 
 // Q) input에 포커스 해제되었을때 검색창 안보이게 하는법
 //ul에 마우스가 들어가있는지 확인?
@@ -568,33 +567,32 @@ FnCheckCookie("popup_1");
 FnCheckCookie("popup_2");
 */
 
-var popupList = ['1','2'];
-if(popupList != null && $(popupList).length > 0){
-  for(i = 0 ; i <= $(popupList).length; i++){
-    FnCheckCookie("popup_" + i)
+var popupList = ["1", "2"];
+if (popupList != null && $(popupList).length > 0) {
+  for (i = 0; i <= $(popupList).length; i++) {
+    FnCheckCookie("popup_" + i);
   }
 }
 
-
-
-
 //무한스크롤
-/* 
+
 function createEle() {
-  for (let i = 1; i <= 5; i++) {
+  for (let i = 1; i <= 8; i++) {
     var listWrap = $("#listWrap");
-    var listLength = listWrap.children().length;
-    var html = `                                <li>
+    var listLength = $(listWrap).children().length;
+    var html = "";
+    html = ` <li>
         <span class="mr-8">05/07 10:00:00</span><span class="inquery-reply bg-red">1</span>
-        <div id="list_${i + listLength}" class="list">
-            <div class="list-click-area" onclick="FnToggleShowElement('#listDetail_1','#list_${
-              i + listLength
-            }')">
+        <div id="list_${1 + listLength}" class="list">
+            <div class="list-click-area" onclick="FnToggleShowElement('#listDetail_${
+              1 + listLength
+            }','#list_${1 + listLength}')">
                 <span class="width-10">123456</span>
                 <span class="width-10">기술문의</span>
                 <span class="width-10">호스팅</span>
-                <span class="width-50 weight-500 list-tit">[호스트센터] 안티바이러스 이벤트 발생 - 심각도수준 :
-                    MEDIUM</span>
+                <span class="width-50 weight-500 list-tit">[호스트센터] 안내_${
+                  1 + listLength
+                } </span>
                 <span class="width-10">
                     <span class="round-state bg-green weight-500">처리완료</span>
                 </span>
@@ -602,7 +600,9 @@ function createEle() {
                         alt="상세보기"></span>
 
             </div>
-            <div id="listDetail_1" class="list-detail-wrap display-none">
+            <div id="listDetail_${
+              1 + listLength
+            }" class="list-detail-wrap display-none">
                 <div class="list-detail bg-gray-0">
                     <div class="box">
                         <span class="mr-20">
@@ -618,7 +618,7 @@ function createEle() {
                         </span>
                     </div>
                     <p>이 경고는 호스트센터에서 제공하는 Sophos 안티바이러스 프로그램에 의해 생성되었습니다 아이피 : 221.143.23.53
-                        발생내용 : PUA가 감지됨: 'C:\Users\DefaultUser\Downloads\0110.exe'의 'XMRig
+                        발생내용 : PUA가 감지됨: 'UsersDefaultUserDownloads0110.exe'의 'XMRig
                         Miner' 심각도 수준 : MEDIUM 발생시간 : 2022-05-07 09:57:55 확인 부탁드리며, 기타 다른 문의
                         사항이
                         있으시면 고객센터에서 자세한 안내 및 지원을 받으실 수 있습니다.</p>
@@ -667,18 +667,36 @@ function createEle() {
                 </div>
             </div>
         </div>
-    </li>
-`;
+    </li>`;
+    $(listWrap).append(html);
+    FnStopLoading()
   }
-} 
-
-function infinityScroll(e) {
-  var scrollWrap = $("#scrollWrap");
-  $(scrollWrap).scroll(function (e) {
-    if ($(e.target).innerHeight() + $(scrollWrap).scrollTop() >= $(e.target).outerHeight()){
-      $(scrollWrap).scrollTop(100);
-    }
-  });
 }
-infinityScroll();
- */
+createEle();
+
+function FnLoading() {
+  var loadingImg = `<li id="loadingImg">로딩중입니다.<li>`;
+  $("#listWrap").append(loadingImg);
+}
+
+function FnStopLoading() {
+  $("#loadingImg").remove();
+}
+
+var timer;
+
+$("#scrollWrap").scroll(function () {
+  var maxHeight = $("#listWrap").height() + $("#searchForm").height();
+  var scrollTop = $("#scrollWrap").outerHeight() + $("#scrollWrap").scrollTop();
+  if (maxHeight - 100 <= scrollTop) {
+    if (timer) {
+      clearTimeout(timer);
+    }
+
+    timer = setTimeout(function () {
+      console.log("event!");
+      FnLoading();
+      setTimeout("createEle() ", 2000);
+    }, 50);
+  }
+});
