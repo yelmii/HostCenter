@@ -8,27 +8,31 @@
     <title>호스트센터</title>
     <link rel="stylesheet" href="css/login.css">
     <script src=" https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://www.google.com/recaptcha/api.js?onload=onloadCallback&render=explicit" async defer>
+    </script>
 </head>
 
 <body>
     <div class="wrap">
-        <form action="#">
-            <h1 class="login-tit"><span class="logo">HOSTCENTER</span> 통합 로그인</h1>
-            <div class="flex mb-30">
-                <a href="#none" class="btn-tab account-btn active" onclick="FnTab(this,1)">대표계정</a>
-                <a href="#none" class="btn-tab account-btn" onclick="FnTab(this,2)">관리자</a>
-            </div>
+        <h1 class="login-tit"><span class="logo">HOSTCENTER</span> 통합 로그인</h1>
+        <div class="flex mb-30">
+            <a href="#none" class="btn-tab account-btn active" onclick="FnTab(this,1)">대표계정</a>
+            <a href="#none" class="btn-tab account-btn" onclick="FnTab(this,2)">관리자</a>
+        </div>
 
-            <div id="tab_1" class="tab">
+        <div id="tab_1" class="tab">
+            <form action="#" method="get" id="captchaTest">
                 <div class="login-input-wrap width-90">
                     <div class="mb-10">
-                        <input id="userId" type="text" class="width-100 " placeholder="대표계정" onfocus="removeWarning(this)" onkeydown="userEnterPress(event)">
+                        <input id="userId" type="text" class="width-100 " placeholder="대표계정"
+                            onfocus="removeWarning(this)" onkeydown="userEnterPress(event)">
                         <div id="userIdWarningMsg" class="warning-msg-wrap display-none">
                             <p class="warning-msg">아이디를 입력하세요</p>
                         </div>
                     </div>
                     <div class="mb-10">
-                        <input id="userPw" type="password" class="width-100 " placeholder="비밀번호" onfocus="removeWarning(this)" onkeydown="userEnterPress(event)">
+                        <input id="userPw" type="password" class="width-100 " placeholder="비밀번호"
+                            onfocus="removeWarning(this)" onkeydown="userEnterPress(event)">
                         <div id="userPwWarningMsg" class="warning-msg-wrap display-none">
                             <p class="warning-msg">비밀번호를 입력하세요</p>
                         </div>
@@ -36,23 +40,29 @@
                     <label><input type="checkbox" class="mr-8"> 아이디 저장</label>
                 </div>
                 <div class="login-btn-wrap width-60">
-                    <a href="#none" id="userLoginBtn" class="login-btn" onclick="FnUserLogin()">로그인</a>
+                    <div id="example1" class="g-recaptcha mb-10"></div>
+                    <input type="submit" value="로그인" id="userLoginBtn" class="login-btn" onclick="return onSubmit()" >
                     <a href="#none" class="login-btn login-google">구글 아이디로 로그인</a>
                     <a href="#none" class="login-btn login-naver">네이버 아이디로 로그인</a>
                 </div>
-            </div>
+            </form>
+            
+        </div>
 
-            <div id="tab_2" class="tab display-none">
+        <div id="tab_2" class="tab display-none">
+            <form action="#">
                 <div class=" login-input-wrap width-90 ">
                     <div class="mb-10">
-                        <input id="adminId" type="text" class="width-100 " placeholder="관리자계정" onfocus="removeWarning(this)" onkeydown="adminEnterPress(event)">
+                        <input id="adminId" type="text" class="width-100 " placeholder="관리자계정"
+                            onfocus="removeWarning(this)" onkeydown="adminEnterPress(event)">
                         <div id="adminIdWarningMsg" class="warning-msg-wrap display-none ">
                             <p class="warning-msg">아이디를 입력하세요</p>
                         </div>
                     </div>
 
                     <div class="mb-10">
-                        <input id="adminPw" type="password" class="width-100 " placeholder="비밀번호" onfocus="removeWarning(this)" onkeydown="adminEnterPress(event)">
+                        <input id="adminPw" type="password" class="width-100 " placeholder="비밀번호"
+                            onfocus="removeWarning(this)" onkeydown="adminEnterPress(event)">
                         <div id="adminPwWarningMsg" class="warning-msg-wrap display-none">
                             <p class="warning-msg">비밀번호를 입력하세요</p>
                         </div>
@@ -61,16 +71,18 @@
                     <label><input type="checkbox" class="mr-8"> 아이디 저장</label>
                 </div>
                 <div class="login-btn-wrap width-60">
-                    <a href="#none" id="amdinLoginBtn" class="login-btn" onclick="FnAdminLogin()" >로그인</a>
+                    <a href="#none" class="login-btn">로그인</a>
                     <a href="#none" class="login-btn login-google">구글 아이디로 로그인</a>
                     <a href="#none" class="login-btn login-naver">네이버 아이디로 로그인</a>
                 </div>
-            </div>
-            <div class="search-id width40 flex">
-                <a href="#none" class="hover-purple">아이디/비밀번호 찾기</a>
-                <a href="#none" class="hover-purple">회원가입</a>
-            </div>
-        </form>
+            </form>
+        </div>
+        <div class="search-id width40 flex">
+            <a href="#none" class="hover-purple">아이디/비밀번호 찾기</a>
+            <a href="#none" class="hover-purple">회원가입</a>
+        </div>
+
+
     </div>
     <div class="lang-wrap">
         <div class="current-lang">
