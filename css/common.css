@@ -852,7 +852,6 @@ table.border-TB tr:last-child {
   .m-width-100 {
     width: 100%;
   }
-
   .wrap {
     width: 100vw;
   }
@@ -1115,7 +1114,6 @@ table.border-TB tr:last-child {
     width: 100vw;
     display: flex;
   }
-
   .main-cont {
     width: calc(100% - 250px);
   }
