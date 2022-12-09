@@ -79,24 +79,38 @@ for (var i = 0; i <= $(userId).length; i++) {
   }
 }
 
-var verifyCallback = function (response) {
-  alert(response);
-};
-var onloadCallback = function () {
-  // Renders the HTML element with id 'example1' as a reCAPTCHA widget.
-  // The id of the reCAPTCHA widget is assigned to 'widgetId1'.
-  grecaptcha.render("example1", {
-    sitekey: "6Lf2nrQgAAAAAB6TGZje4qezRzZsnUSuah-YDy6e",
-    callback: onSubmit
-  });
-  
-};
+ // 지금 여기 타는거 맞아요? 모르겠어요 ㅋㅋㅋㅋ 모르면 어떻게해요!! 
 
- function onSubmit(){
+//var token = grecaptcha.getResponse();
+console.log(token);
+/* $.ajax({
+  method: "POST",
+  url: "https://www.google.com/recaptcha/api/siteverify?secret=6Lf2nrQgAAAAABq1aV2_lxRNMgh-sS0C1z66fyDr&response=" + token,
+  dataType: "json",
+});
+  */
+
+
+
+function onSubmit() {
   var v = grecaptcha.getResponse();
-  if (v.length != 0) {
-    return FnUserLogin();
-  }else if(v.length == 0){
-    return alert('캡챠인증을 해주세요');
-  }
+
+  var token = v.length != 0 ?  FnUserLogin() : alert("캡챠인증을 해주세요");
+}
+
+function Fntest(){
+  // alert("token : " + token);
+  // return;
+console.log(window.location.origin);
+  alert("START");
+  $.ajax({
+    method: "POST",
+    url: "https://www.google.com/recaptcha/api/siteverify",
+    data : { "secret" : "6Lf2nrQgAAAAABq1aV2_lxRNMgh-sS0C1z66fyDr", "response" : "" },
+    dataType: "json",
+    success : function (data){
+      // alert(data);
+    }
+  });
+  alert("END");
 }
